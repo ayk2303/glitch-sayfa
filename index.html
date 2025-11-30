@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>System Breach</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #000;
+      color: #f00;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      overflow: hidden;
+    }
+
+    .screen {
+      position: fixed;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+      background:
+        radial-gradient(circle at center, #150000 0%, #000 70%);
+      color: #f00;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .title {
+      font-size: 1.6rem;
+      letter-spacing: 0.18em;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .small {
+      font-size: 0.75rem;
+      opacity: 0.5;
+      margin-top: 10px;
+    }
+
+    /* Glitch efektli text */
+    .glitch {
+      position: relative;
+      font-size: 1.3rem;
+      text-transform: uppercase;
+    }
+
+    .glitch::before,
+    .glitch::after {
+      content: attr(data-text);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      overflow: hidden;
+      clip: rect(0, 900px, 0, 0);
+    }
+
+    .glitch::before {
+      animation: glitchTop 0.5s infinite linear alternate-reverse;
+    }
+
+    .glitch::after {
+      animation: glitchBottom 0.6s infinite linear alternate-reverse;
+    }
+
+    @keyframes glitchTop {
+      0% {
+        clip: rect(0, 9999px, 0, 0);
+        transform: translate(-2px, -2px);
+        color: #ff0033;
+      }
+      50% {
+        clip: rect(0, 9999px, 14px, 0);
+        transform: translate(2px, 0);
+      }
+      100% {
+        clip: rect(0, 9999px, 6px, 0);
+        transform: translate(-1px, 1px);
+        color: #ff3300;
+      }
+    }
+
+    @keyframes glitchBottom {
+      0% {
+        clip: rect(0, 9999px, 0, 0);
+        transform: translate(2px, 1px);
+        color: #ff3300;
+      }
+      50% {
+        clip: rect(8px, 9999px, 22px, 0);
+        transform: translate(-2px, 0);
+      }
+      100% {
+        clip: rect(4px, 9999px, 18px, 0);
+        transform: translate(1px, -1px);
+        color: #ff0033;
+      }
+    }
+
+    /* Glitch aşamasında hafif titreşim */
+    .screen.glitch-phase {
+      animation: screenShake 0.08s infinite;
+      filter: contrast(1.4) saturate(1.4) brightness(0.9);
+    }
+
+    @keyframes screenShake {
+      0% {
+        transform: translate(0, 0);
+      }
+      50% {
+        transform: translate(-1px, 1px);
+      }
+      100% {
+        transform: translate(1px, -1px);
+      }
+    }
+
+    /* Freeze aşaması */
+    .freeze-overlay {
+      position: fixed;
+      inset: 0;
+      background: radial-gradient(circle at center, #200000 0%, #000 70%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      color: #f00;
+      text-align: center;
+      padding: 20px;
+      pointer-events: none;
+    }
+
+    .freeze-overlay.frozen {
+      pointer-events: all; /* tıklanamıyor hissi */
+    }
+
+    .freeze-bar {
+      width: 70%;
+      max-width: 260px;
+      height: 6px;
+      border: 1px solid #f00;
+      margin-top: 15px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .freeze-bar-inner {
+      position: absolute;
+      inset: 0;
+      transform: translateX(-100%);
+      background: linear-gradient(90deg, #f00, #b00020, #f00);
+      animation: freezeProgress 3.6s linear forwards;
+    }
+
+    @keyframes freezeProgress {
+      to {
+        transform: translateX(0%);
+      }
+    }
+
+    /* Final ekran */
+    .final-title {
+      font-size: 2rem;
+      margin-bottom: 6px;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+    }
+
+    .final-sub {
+      font-size: 0.9rem;
+      opacity: 0.8;
+      margin-bottom: 20px;
+    }
+
+    .tagline {
+      font-size: 0.8rem;
+      opacity: 0.6;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      margin-top: 4px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      padding: 10px 18px;
+      border-radius: 999px;
+      border: 1px solid #f00;
+      background: transparent;
+      color: #f00;
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    /* hafif scanline efekti */
+    .scanlines::before {
+      content: "";
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      background: repeating-linear-gradient(
+        to bottom,
+        rgba(255, 0, 0, 0.08),
+        rgba(255, 0, 0, 0.08) 1px,
+        transparent 2px,
+        transparent 3px
+      );
+      mix-blend-mode: screen;
+      opacity: 0.35;
+    }
+  </style>
+</head>
+<body class="scanlines">
+  <!-- Opsiyonel glitch ses efekti (glitch.mp3 dosyasını kendin ekleyeceksin) -->
+  <audio id="glitchAudio" src="glitch.mp3" preload="auto"></audio>
+
+  <!-- Aşama 1: Glitch ekran -->
+  <div id="glitchScreen" class="screen glitch-phase">
+    <div class="title">SİSTEM ANOMALİSİ</div>
+    <div class="subtitle">Yetkisiz bir NFC tetiklemesi algılandı.</div>
+    <div class="glitch" data-text="SİSTEM ÇÖKÜYOR...">SİSTEM ÇÖKÜYOR...</div>
+    <div class="small">Görüntü istikrarsız. Lütfen dokunmayın.</div>
+  </div>
+
+  <!-- Aşama 2: Freeze -->
+  <div id="freezeOverlay" class="freeze-overlay hidden">
+    <div class="title">CİHAZ KİLİTLENDİ</div>
+    <div class="subtitle">Tüm girişler geçici olarak bloke edildi.</div>
+    <div class="freeze-bar">
+      <div class="freeze-bar-inner"></div>
+    </div>
+    <div class="small">Veriler karartılıyor... SESSİZ KALIN.</div>
+  </div>
+
+  <!-- Aşama 3: Şaka / Final ekran -->
+  <div id="finalScreen" class="screen hidden">
+    <div class="final-title">YEMREZ</div>
+    <div class="tagline">DARK SIGNAL</div>
+    <div class="final-sub">
+      Bu sadece bir simülasyondu. <br />
+      Cihazına dokunmadım, sadece zihnine.
+    </div>
+    <button class="btn" onclick="window.location.reload()">TEKRAR ÇAĞIR</button>
+    <div class="small">Tetikleyici: NFC kartın. İmza: YEMREZ.</div>
+  </div>
+
+  <script>
+    // Zamanlamalar (milisaniye)
+    const GLITCH_DURATION = 2200; // 2.2 saniye glitch
+    const FREEZE_DURATION = 3600; // 3.6 saniye freeze
+
+    const glitchScreen = document.getElementById("glitchScreen");
+    const freezeOverlay = document.getElementById("freezeOverlay");
+    const finalScreen = document.getElementById("finalScreen");
+    const glitchAudio = document.getElementById("glitchAudio");
+
+    function startSequence() {
+      // Ses dosyan varsa çalmayı dene
+      try {
+        if (glitchAudio) {
+          const playPromise = glitchAudio.play();
+          if (playPromise !== undefined) {
+            playPromise.catch(() => {
+              // bazı tarayıcılar otomatik sesi bloklayabilir, sorun değil
+            });
+          }
+        }
+      } catch (e) {}
+
+      // 1) Glitch fazı zaten açık, süreyi bekle
+      setTimeout(() => {
+        glitchScreen.classList.remove("glitch-phase");
+        glitchScreen.classList.add("hidden");
+
+        // Freeze ekranını aç
+        freezeOverlay.classList.remove("hidden");
+        freezeOverlay.classList.add("frozen");
+
+        // 2) Freeze süresi bitince final ekrana geç
+        setTimeout(() => {
+          freezeOverlay.classList.add("hidden");
+          finalScreen.classList.remove("hidden");
+        }, FREEZE_DURATION);
+      }, GLITCH_DURATION);
+    }
+
+    window.addEventListener("load", startSequence);
+  </script>
+</body>
+</html>
