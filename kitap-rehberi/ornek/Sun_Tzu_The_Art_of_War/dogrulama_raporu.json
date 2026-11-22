@@ -1,0 +1,57 @@
+{
+  "file": "ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf",
+  "ok": true,
+  "problems": [],
+  "warnings": [],
+  "pages": 89,
+  "metadata_title": "Sun Tzu on the Art of War — Türkçe Okuma Rehberi",
+  "outline_entries": 17,
+  "sections_found": 10,
+  "fonts": [
+    "AAAAAA+Caladea-Bold",
+    "AAAAAA+Caladea-Italic",
+    "AAAAAA+Caladea-Regular",
+    "AAAAAA+Carlito-Bold",
+    "AAAAAA+Carlito-BoldItalic",
+    "AAAAAA+Carlito-Italic",
+    "AAAAAA+Carlito-Regular"
+  ],
+  "turkish_char_counts": {
+    "ç": 1671,
+    "ğ": 1618,
+    "ı": 7784,
+    "İ": 309,
+    "ö": 1857,
+    "ş": 2875,
+    "ü": 3883,
+    "Ç": 57,
+    "Ğ": 17,
+    "Ö": 267,
+    "Ş": 40,
+    "Ü": 87
+  },
+  "near_blank_pages": [],
+  "counts": {
+    "lessons": 18,
+    "seven_day_plan": 7,
+    "essential_ideas": 10,
+    "multiple_choice": 15,
+    "open_ended": 10,
+    "critical_thinking": 5,
+    "deep_understanding": 5,
+    "chapters_analyzed": 13,
+    "units_to_analyze": 13
+  },
+  "previews": [
+    "01_kapak_s1.png",
+    "02_icindekiler_s2.png",
+    "03_genel_bakis_s3.png",
+    "04_bolum_analizi_s7.png",
+    "05_kavramlar_s64.png",
+    "06_dersler_s71.png",
+    "07_uygulama_s76.png",
+    "08_test_s81.png",
+    "09_cevap_s85.png",
+    "10_erisim_s89.png"
+  ]
+}

@@ -1,0 +1,241 @@
+{
+  "central_message": "Savaş, bir devletin varlığını belirleyen ölüm-kalım meselesidir ve bu yüzden duyguyla değil akılla yönetilmelidir. Zafer savaş alanından önce; bilgide, hesapta, doğru konumda ve esneklikte kazanılır. En üstün başarı en az yıkımla, mümkünse hiç savaşmadan elde edilen başarıdır; çünkü yıkılan bir devlet ve kaybedilen canlar geri gelmez.",
+  "essential_ideas": [
+    {
+      "idea": "Savaş bir ölüm-kalım meselesidir",
+      "explanation": "Devletin güvenliği ya da yıkımı savaşa bağlıdır; bu yüzden en ciddi biçimde incelenmelidir.",
+      "pages": "1"
+    },
+    {
+      "idea": "Beş etken ve yedi soru",
+      "explanation": "Ahlak yasası, gök, yer, komutan ve yöntem-disiplin üzerinden yapılan karşılaştırma sonucu önceden gösterir.",
+      "pages": "1–2"
+    },
+    {
+      "idea": "Bütün savaşlar aldatmaya dayanır",
+      "explanation": "Güç ve niyeti gizlemek, rakibi yanlış kararlara yöneltir.",
+      "pages": "2"
+    },
+    {
+      "idea": "Uzun savaştan kimse kazançlı çıkmaz",
+      "explanation": "Savaşın günlük maliyeti ağırdır; amaç hızlı ve kesin zaferdir.",
+      "pages": "4–6"
+    },
+    {
+      "idea": "Savaşmadan kazanmak en üstün başarıdır",
+      "explanation": "Önce düşmanın planlarını boz; kuşatma en kötü seçenektir.",
+      "pages": "7"
+    },
+    {
+      "idea": "Düşmanı ve kendini tanı",
+      "explanation": "İkisini bilen yüz savaştan korkmaz; gök ve yeri de bilen zaferini tamamlar.",
+      "pages": "9, 33"
+    },
+    {
+      "idea": "Önce yenilmez ol, sonra kazan",
+      "explanation": "Yenilmezlik senin elinde, fırsat düşmanın hatasındadır; muzaffer stratejist zafer kesinleşince savaşır.",
+      "pages": "10–11"
+    },
+    {
+      "idea": "Güçlüden kaçın, zayıfa vur; su gibi uyum sağla",
+      "explanation": "Gizlilikle gücünü yoğunlaştır, taktiklerini rakibe göre değiştir.",
+      "pages": "15–18"
+    },
+    {
+      "idea": "Yenilgi liderin kusurundan doğar",
+      "explanation": "Beş tehlikeli kusur ve altı felaket, başarısızlığın kaynağını liderin karakterinde ve kararlarında gösterir.",
+      "pages": "24, 31–32"
+    },
+    {
+      "idea": "Öfkeyle değil, bilgiyle hareket et",
+      "explanation": "Kararlar açık bir avantaja dayanmalı; bu avantajı gösteren bilgi ancak insanlardan, casuslardan gelir.",
+      "pages": "42–43"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Ahlak yasası",
+      "original_term": "Moral Law",
+      "definition": "Halk ile hükümdar arasındaki uyum ve ortak amaç."
+    },
+    {
+      "term": "Gök",
+      "original_term": "Heaven",
+      "definition": "Zaman, mevsim ve hava koşulları."
+    },
+    {
+      "term": "Yer",
+      "original_term": "Earth",
+      "definition": "Mesafe, arazi, tehlike ve güvenlik koşulları."
+    },
+    {
+      "term": "Yöntem ve disiplin",
+      "original_term": "Method and discipline",
+      "definition": "Örgütlenme, rütbe düzeni, ikmal ve harcama denetimi."
+    },
+    {
+      "term": "Aldatma",
+      "original_term": "deception",
+      "definition": "Gerçek güç ve niyeti gizleyerek rakibi yanıltma."
+    },
+    {
+      "term": "Hileyle saldırı",
+      "original_term": "attack by stratagem",
+      "definition": "Düşmanı yok etmeden, plan ve baskıyla etkisiz kılma."
+    },
+    {
+      "term": "Orduyu kösteklemek",
+      "original_term": "hobbling the army",
+      "definition": "Bilgisiz otoritenin uygulanamaz emirlerle orduyu felç etmesi."
+    },
+    {
+      "term": "Taktik düzenleme",
+      "original_term": "tactical dispositions",
+      "definition": "Yenilgiyi imkânsız kılan ve fırsatı bekleyen konumlanma."
+    },
+    {
+      "term": "Enerji",
+      "original_term": "energy",
+      "definition": "Örgütlenme ve konumdan doğan, doğru anda serbest bırakılan güç."
+    },
+    {
+      "term": "Doğrudan / dolaylı",
+      "original_term": "direct / indirect",
+      "definition": "Beklenen açık hamle ve beklenmedik şaşırtıcı hamle."
+    },
+    {
+      "term": "Zayıf ve güçlü noktalar",
+      "original_term": "weak points and strong",
+      "definition": "Rakibin korunmasız ve korunaklı yerleri."
+    },
+    {
+      "term": "Sapma sanatı",
+      "original_term": "artifice of deviation",
+      "definition": "Dolambaçlı yolu seçip hedefe rakipten önce varma."
+    },
+    {
+      "term": "Taktiklerde değişkenlik",
+      "original_term": "variation of tactics",
+      "definition": "Planları koşullara göre değiştirme yeteneği."
+    },
+    {
+      "term": "Beş tehlikeli kusur",
+      "original_term": "five dangerous faults",
+      "definition": "Pervasızlık, korkaklık, aceleci öfke, aşırı onur hassasiyeti, aşırı kaygı."
+    },
+    {
+      "term": "Altı felaket",
+      "original_term": "six calamities",
+      "definition": "Kaçış, itaatsizlik, çöküş, yıkım, düzensizlik, bozgun."
+    },
+    {
+      "term": "Dokuz durum",
+      "original_term": "nine situations / varieties of ground",
+      "definition": "Dağınık, kolay, çekişmeli, açık, kesişen yollar, ciddi, zor, kuşatılmış, çaresiz arazi."
+    },
+    {
+      "term": "Çaresiz arazi",
+      "original_term": "desperate ground",
+      "definition": "Ancak hemen savaşarak kurtulunabilecek durum."
+    },
+    {
+      "term": "Shuai-jan",
+      "original_term": "shuai-jan",
+      "definition": "Parçaları birbirini koruyan yılan; tek vücut olmuş ordunun simgesi."
+    },
+    {
+      "term": "Önceden bilgi",
+      "original_term": "foreknowledge",
+      "definition": "Düşmanın durumunu olaylardan önce bilmek."
+    },
+    {
+      "term": "Dönme casus",
+      "original_term": "converted spy",
+      "definition": "Kendi tarafına kazandırılmış düşman casusu; casus sisteminin anahtarı."
+    },
+    {
+      "term": "Krallığın mücevheri",
+      "original_term": "jewel of the kingdom",
+      "definition": "Ün ve utanç kaygısı olmadan yalnızca ülkesini düşünen general."
+    }
+  ],
+  "names_events": [
+    {
+      "name": "Sun Tzu",
+      "note": "Öğütleri birinci ağızdan veren yazar; her bölüm “Sun Tzu dedi ki” diye başlar."
+    },
+    {
+      "name": "Lionel Giles",
+      "note": "Eseri 1910'da Çince aslından İngilizceye çeviren çevirmen."
+    },
+    {
+      "name": "Sarı İmparator",
+      "note": "Dört arazi bilgisiyle dört hükümdarı yendiği anlatılan efsanevi hükümdar (s. 25)."
+    },
+    {
+      "name": "Wu ve Yueh",
+      "note": "Birbirine düşman iki devlet/halk; aynı teknede fırtınaya yakalanınca yardımlaşırlar (s. 17, 37)."
+    },
+    {
+      "name": "Chu ve Kuei",
+      "note": "Köşeye sıkışan askerlerin ulaşabileceği cesaretin simgesi olarak anılırlar (s. 36)."
+    },
+    {
+      "name": "I Chih",
+      "note": "Hsia'ya hizmet etmiş; Yin hanedanının yükselişi ona bağlanır (s. 45)."
+    },
+    {
+      "name": "Lu Ya",
+      "note": "Yin'e hizmet etmiş; Chou hanedanının yükselişi ona bağlanır (s. 45)."
+    },
+    {
+      "name": "Ordu Yönetimi Kitabı",
+      "note": "Sun Tzu'nun gong, davul ve sancak kullanımı için alıntı yaptığı eski askerî metin (s. 21)."
+    },
+    {
+      "name": "Surlu kent kuşatması",
+      "note": "Altı aylık hazırlık ve askerlerin üçte birinin ölümüyle sonuçlanan en kötü seçenek örneği (s. 7)."
+    },
+    {
+      "name": "Zorlu yürüyüş",
+      "note": "Yüz li'de ordunun ancak onda birinin hedefe ulaştığı aceleci manevra örneği (s. 19)."
+    }
+  ],
+  "memorable_arguments": [
+    {
+      "argument": "Her savaşı kazanmak değil, düşmanın direncini savaşmadan kırmak en üstün başarıdır.",
+      "pages": "7"
+    },
+    {
+      "argument": "Muzaffer stratejist ancak zafer kazanıldıktan sonra savaşa girer; kaybeden önce savaşır, sonra zafer arar.",
+      "pages": "11"
+    },
+    {
+      "argument": "Her yere takviye gönderen her yerde zayıf olur.",
+      "pages": "16"
+    },
+    {
+      "argument": "Askerî taktik su gibidir: güçlüden kaçar, zayıfa akar ve sabit bir şekli yoktur.",
+      "pages": "18"
+    },
+    {
+      "argument": "Bir orduyu kuşattığında bir çıkış yolu bırak; çaresiz düşmanı fazla sıkıştırma.",
+      "pages": "22"
+    },
+    {
+      "argument": "Öfke sevince dönebilir ama yıkılan bir krallık ve ölen insanlar geri gelmez.",
+      "pages": "42"
+    },
+    {
+      "argument": "Günde bin ons gümüşe mal olan bir savaşta yüz onsluk bilgiyi esirgemek insanlık dışılığın doruğudur.",
+      "pages": "43"
+    }
+  ],
+  "one_page_summary": [
+    "Sun Tzu'nun Savaş Sanatı, Lionel Giles'ın 1910 tarihli çevirisiyle on üç kısa bölümden oluşan bir strateji kılavuzudur. Kitap savaşın bir devlet için ölüm-kalım meselesi olduğu tespitiyle açılır ve bu yüzden savaşın duyguyla değil sistemli bir akılla yönetilmesi gerektiğini savunur. İlk bölüm bu aklın temel aracını verir: ahlak yasası, gök, yer, komutan ve yöntem-disiplinden oluşan beş etken ile iki tarafı karşılaştıran yedi soru. Yazara göre zafer, savaştan önce “tapınakta” yapılan hesaplarla kazanılır; hesap yapmayan kaybeder. Aynı bölüm, bütün savaşların aldatmaya dayandığını da söyler.",
+    "İkinci ve üçüncü bölümler savaşın bedelini ve en iyi zaferin ne olduğunu tartışır. Yüz bin kişilik bir ordunun günde bin ons gümüşe mal olduğu, uzun seferlerin silahları köreltip halkı yoksullaştırdığı ve uzun savaştan hiçbir ülkenin kazançlı çıkmadığı anlatılır. Bu yüzden en üstün başarı savaşmadan kazanmaktır: önce düşmanın planlarını bozmak, sonra güçlerinin birleşmesini önlemek; surlu kentleri kuşatmak ise en kötü seçenektir. Kuvvet oranlarına göre davranma kuralı, hükümdarın orduya bilgisizce müdahalesinin zararları ve zaferin beş koşulu da burada yer alır. Bölüm, düşmanı ve kendini tanıyanın yüz savaştan korkmayacağı sözüyle biter.",
+    "Dördüncü, beşinci ve altıncı bölümler gücün doğasını inceler. Usta savaşçı önce kendini yenilmez kılar, sonra düşmanın verdiği fırsatı bekler; zaferi hata yapmayarak, gösterişsizce kazanır. Güç, büyük orduları örgütlemekten, doğrudan ve dolaylı hamleleri sonsuz biçimlerde birleştirmekten ve askerleri yokuş aşağı yuvarlanan taşlar gibi ivme kazanacakları konumlara yerleştirmekten doğar. İnisiyatifi elde tutan, gizliliği koruyan ve gücünü yoğunlaştıran taraf, sayıca az olsa bile seçtiği noktada üstün olur. Su gibi güçlüden kaçıp zayıfa yönelmek ve taktikleri rakibe göre sürekli değiştirmek gerekir.",
+    "Yedinci bölümden on birinci bölüme kadar kitap sahaya iner. Manevra en zor iştir: aceleyle yapılan zorlu yürüyüşler orduyu dağıtır, ikmalden kopan ordu kaybolur, arazi bilgisi ve yerel rehber vazgeçilmezdir. İşaretler büyük kitleleri tek vücut yapar; düşmanın morali, öz denetimi ve koşulları okunmalı, çaresiz düşmana çıkış yolu bırakılmalıdır. Taktikler koşullara göre değişmeli, gerekirse hükümdarın bazı emirlerine uyulmamalıdır. Yenilgilerin kaynağı doğada değil liderdedir: beş tehlikeli kusur ve altı felaket bunu gösterir. Altı arazi ve dokuz durum sınıflandırması, ortamın ve çaresizliğin askerlerin psikolojisini nasıl değiştirdiğini anlatır.",
+    "Son iki bölüm kitabı iki güçlü uyarıyla kapatır. Ateşle saldırı bölümü, en yıkıcı aracın bile doğru zamanlama gerektirdiğini gösterdikten sonra, hiçbir hükümdarın öfkesi, hiçbir generalin kırgınlığı için savaşmaması gerektiğini söyler; çünkü yıkılan krallık ve ölen insanlar geri gelmez. Casuslar bölümü ise bütün hesabın dayandığı şeyi, önceden bilgiyi ele alır: bu bilgi ruhlardan, deneyimden ya da soyut hesaptan değil, ancak insanlardan elde edilir. Böylece kitap başladığı yere döner: zafer, gerçeği bilen ve onu soğukkanlılıkla kullanan aklın ürünüdür."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "title_tr": "Taktiklerde Değişkenlik",
+  "main_topic": "Bölüm, farklı arazi ve durumlarda nasıl davranılacağını özetleyen kısa kurallarla başlar ve kuralların bile koşullara göre esnetilmesi gerektiğini savunur; buna hükümdarın bazı emirlerine uyulmaması da dahildir. Ardından kararlarda avantaj ile dezavantajın birlikte tartılması, düşmanın gelmeyeceğine değil kendi hazırlığına güvenme ve generalin beş tehlikeli kusuru anlatılır.",
+  "purpose": "Yazar, kuralları ezberleyen değil, onları duruma göre uyarlayabilen bir liderlik anlayışı kurmak ister. Ayrıca yenilgilerin çoğunlukla dış koşullardan değil, liderin karakter kusurlarından doğduğunu göstermek ister.",
+  "summary_paragraphs": [
+    "Bölüm, generalin emirlerini hükümdardan alıp orduyu topladığını hatırlatan bir cümleyle açılır ve hemen ardından durumlara göre kısa kurallar sıralar: zorlu arazide kamp kurma; ana yolların kesiştiği yerde müttefiklerle el ele ver; tehlikeli biçimde yalıtılmış mevzilerde oyalanma; kuşatılmış durumlarda hileye başvur; çaresiz durumda savaşmak zorundasın (s. 23). Ardından bölümün en cesur cümlesi gelir: izlenmemesi gereken yollar, saldırılmaması gereken ordular, kuşatılmaması gereken kentler, ele geçirilmeye çalışılmaması gereken mevziler ve uyulmaması gereken hükümdar emirleri vardır (s. 23).",
+    "Yazara göre taktik değişkenliğin sağladığı avantajları iyice anlayan general birliklerini nasıl kullanacağını bilir. Bunları anlamayan general araziyi ne kadar iyi tanırsa tanısın bilgisini pratiğe dökemez. Planlarını değiştirmeyi bilmeyen savaş öğrencisi, “Beş Avantaj”ı bilse bile adamlarından en iyi şekilde yararlanamaz (s. 23). Bu yüzden bilge liderin planlarında avantaj ve dezavantaj hesapları bir arada düşünülür. Avantaj beklentisi bu şekilde dengelenirse planın esas kısmı gerçekleştirilebilir; zorlukların ortasında her zaman bir avantajı yakalamaya hazır olunursa talihsizlikten kurtulunabilir (s. 23).",
+    "Sun Tzu düşman liderleri yıpratma yollarını da sayar: onlara zarar vererek güçlerini azalt, başlarına dert aç ve onları sürekli meşgul et, aldatıcı cazibeler sunarak istediğin noktaya koşmalarını sağla (s. 24). Ardından savunma anlayışını özetleyen bir ilke gelir: savaş sanatı, düşmanın gelmeme ihtimaline değil kendi hazırlığımıza; saldırmama şansına değil mevzimizi saldırılmaz kılmış olmamıza güvenmeyi öğretir (s. 24).",
+    "Bölümün son ve en bilinen kısmı generalin beş tehlikeli kusurudur: yıkıma götüren pervasızlık; esarete götüren korkaklık; hakaretle kışkırtılabilen aceleci öfke; utanca karşı aşırı hassas bir onur duygusu; adamları için aşırı kaygı, ki bu da onu endişe ve sıkıntıya sürükler (s. 24). Yazar bunlara generalin beş ağır günahı der ve savaşın yürütülmesi için yıkıcı olduklarını söyler. Bir ordu bozguna uğrayıp lideri öldürüldüğünde, nedenin mutlaka bu beş kusur arasında bulunacağını belirtir ve bunların üzerinde derin derin düşünülmesini ister (s. 24)."
+  ],
+  "key_points": [
+    {"point": "Duruma göre kısa davranış kuralları", "explanation": "Zorlu arazide kamp kurma, kavşakta müttefik ara, yalıtılmış yerde oyalanma, kuşatılınca hile yap, çaresizken savaş.", "pages": "23"},
+    {"point": "Her kurala ve emre uyulmaz", "explanation": "Bazı yollar izlenmez, bazı ordulara saldırılmaz, bazı kentler kuşatılmaz; hükümdarın bazı emirleri de uygulanmamalıdır.", "pages": "23"},
+    {"point": "Bilgi ancak esneklikle işe yarar", "explanation": "Araziyi tanımak ya da “Beş Avantaj”ı bilmek, planlar koşullara göre değiştirilemiyorsa sonuç vermez.", "pages": "23"},
+    {"point": "Avantaj ve dezavantaj birlikte tartılır", "explanation": "Bilge lider iyimser beklentiyi riskle dengeler; zorluk içinde de fırsat arar.", "pages": "23"},
+    {"point": "Düşmanı yıpratmanın yolları", "explanation": "Zarar vererek zayıflat, sürekli meşgul et, sahte cazibelerle istediğin yere koştur.", "pages": "24"},
+    {"point": "Düşmanın iyi niyetine değil kendi hazırlığına güven", "explanation": "Güvenlik, rakibin gelmeyeceği umuduna değil, saldırılmaz bir konum yaratmış olmaya dayanır.", "pages": "24"},
+    {"point": "Generalin beş tehlikeli kusuru", "explanation": "Pervasızlık, korkaklık, aceleci öfke, aşırı onur hassasiyeti ve adamları için aşırı kaygı; yenilgilerin nedeni bunlardır.", "pages": "24"}
+  ],
+  "examples": [
+    {"title": "Uyulmaması gereken hükümdar emirleri", "description": "Yazar, izlenmemesi gereken yollar ve saldırılmaması gereken ordularla birlikte hükümdarın bazı emirlerinin de uygulanmaması gerektiğini söyler.", "purpose": "Sahadaki gerçekliğin, uzaktan verilen emirlerden üstün tutulması gerektiğini göstermek.", "pages": "23"},
+    {"title": "Bozguna uğrayan ordu ve ölen lider", "description": "Bir ordu yenilip lideri öldüğünde nedenin beş tehlikeli kusurdan birinde aranması gerektiği belirtilir.", "purpose": "Yenilginin kökenini liderin karakterinde aramayı öğretmek.", "pages": "24"}
+  ],
+  "key_messages": [
+    "Kurallar rehberdir, zincir değil; koşullar değişince plan da değişmelidir.",
+    "Kararlarda kazanç ve riski birlikte düşün.",
+    "Güvenliğini rakibin niyetine değil, kendi hazırlığına bağla.",
+    "Liderin en büyük düşmanı kendi karakter kusurlarıdır.",
+    "Erdem sandığımız eğilimler bile (onur, şefkat) aşırıya kaçınca zaafa dönüşür."
+  ],
+  "concepts": [
+    {"term": "Taktiklerde değişkenlik", "original_term": "variation of tactics", "definition": "Planları ve davranışları koşullara göre değiştirebilme yeteneği.", "pages": "23"},
+    {"term": "Beş Avantaj", "original_term": "Five Advantages", "definition": "Metinde adı geçen ama bu yorumsuz baskıda tanımlanmayan bir avantajlar listesi; bölümün başındaki durum kurallarına işaret ettiği düşünülebilir (yorum).", "pages": "23"},
+    {"term": "Generalin beş tehlikeli kusuru", "original_term": "five dangerous faults", "definition": "Pervasızlık, korkaklık, aceleci öfke, aşırı onur hassasiyeti ve adamları için aşırı kaygı.", "pages": "24"},
+    {"term": "Saldırılmaz mevzi", "original_term": "position unassailable", "definition": "Düşmanın saldırmamasını umut etmek yerine, saldırının başarılı olamayacağı bir konum yaratmak.", "pages": "24"}
+  ],
+  "people": [
+    {"name": "General", "role": "Taktikleri koşullara göre değiştirmesi ve beş tehlikeli kusurdan kaçınması gereken lider.", "pages": "23–24"},
+    {"name": "Hükümdar", "role": "Bazı emirlerine uyulmaması gerekebilecek otorite.", "pages": "23"},
+    {"name": "Düşman liderleri (hostile chiefs)", "role": "Zarar verilerek, meşgul edilerek ve sahte cazibelerle yıpratılacak rakipler.", "pages": "24"}
+  ],
+  "events": [],
+  "simple_explanations": [
+    {"idea": "Düşmanın gelmeyeceğine değil kendi hazırlığına güvenmek", "everyday_example": "Bir şirketin “bizi kimse hacklemez” diye düşünmek yerine sistemlerini saldırıya dayanıklı hâle getirmesi gibi. Güvenlik, kötü bir şeyin olmayacağını ummak değil, olsa bile zarar vermeyeceği bir düzen kurmaktır."},
+    {"idea": "Aşırı onur hassasiyeti bir kusurdur", "everyday_example": "Bir toplantıda küçük bir eleştiriye alınıp aceleyle ve inatla yanlış bir karar savunan yönetici, rakibin kolayca kışkırtabileceği biridir. Sun Tzu'ya göre kendini fazla ciddiye alan lider manipülasyona açıktır."}
+  ],
+  "easily_missed": [
+    {"detail": "Beş kusurun sonuncusu, adamları için aşırı kaygıdır; yazar şefkatin bile aşırıya kaçınca yıkıcı olabileceğini söyler.", "pages": "24"},
+    {"detail": "“Beş Avantaj” ifadesi bu baskıda açıklanmadan geçer; rehber bu terimin içeriğini kitapta bulunmadığı için tahmin etmemiştir.", "pages": "23"},
+    {"detail": "Hükümdarın bazı emirlerine uyulmaması gerektiği fikri, onuncu bölümde “hükümdar yasaklasa bile kazanılacaksa savaş” ilkesiyle yeniden ortaya çıkar.", "pages": "23"}
+  ],
+  "short_quotes": [
+    {"text": "rely not on the likelihood of the enemy's not coming", "translation": "düşmanın gelmeme ihtimaline güvenme", "pages": "24"}
+  ],
+  "connections_previous": "Bir önceki bölüm manevranın koşullara bağlı yasaklarıyla (yokuş yukarı saldırma, çaresiz düşmanı sıkıştırma vb.) bitmişti. Bu bölüm o mantığı genelleştirir: her kural koşullara göre esnetilmelidir.",
+  "connections_next": "Bölüm farklı arazi durumlarına kısa kurallarla değinir; bir sonraki bölüm ordunun yürüyüşte nasıl kamp kuracağını ve düşmanın işaretlerinin nasıl okunacağını çok daha ayrıntılı biçimde ele alır.",
+  "analyst_comment": "Kısa ama yoğun bir bölümdür. Hükümdar emirlerine koşullu itaatsizlik fikri, dönemi için dikkat çekici bir sahada yetki savunusudur ve bugünkü yetki devri tartışmalarıyla örtüşür. Beş kusur listesi, liderliğin bir karakter meselesi olduğunu kısa ve akılda kalıcı biçimde gösterir. Zayıf yanı, “Beş Avantaj” gibi kavramların bu baskıda açıklanmamasıdır; okur bu boşluğu doldurmak için yorumlu baskılara başvurmak zorunda kalabilir.",
+  "coverage_note": ""
+}

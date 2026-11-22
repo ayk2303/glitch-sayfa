@@ -1,0 +1,161 @@
+{
+  "source": "heuristic",
+  "confidence": "medium",
+  "notes": "Sayfa başı büyük puntolu başlıklar ve bölüm kalıplarından",
+  "units": [
+    {
+      "index": 1,
+      "kind": "front",
+      "title": "Ön sayfalar (kapak, künye, içindekiler)",
+      "start": 1,
+      "end": 4,
+      "number": null,
+      "part": "",
+      "analyze": false,
+      "parts": []
+    },
+    {
+      "index": 2,
+      "kind": "chapter",
+      "title": "Laying Plans",
+      "start": 5,
+      "end": 7,
+      "number": 1,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 3,
+      "kind": "chapter",
+      "title": "Waging War",
+      "start": 8,
+      "end": 10,
+      "number": 2,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 4,
+      "kind": "chapter",
+      "title": "Attack By Stratagem",
+      "start": 11,
+      "end": 13,
+      "number": 3,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 5,
+      "kind": "chapter",
+      "title": "Tactical Dispositions",
+      "start": 14,
+      "end": 15,
+      "number": 4,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 6,
+      "kind": "chapter",
+      "title": "Energy",
+      "start": 16,
+      "end": 18,
+      "number": 5,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 7,
+      "kind": "chapter",
+      "title": "Weak Points And Strong",
+      "start": 19,
+      "end": 22,
+      "number": 6,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 8,
+      "kind": "chapter",
+      "title": "Maneuvering",
+      "start": 23,
+      "end": 26,
+      "number": 7,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 9,
+      "kind": "chapter",
+      "title": "Variation In Tactics",
+      "start": 27,
+      "end": 28,
+      "number": 8,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 10,
+      "kind": "chapter",
+      "title": "The Army On The March",
+      "start": 29,
+      "end": 33,
+      "number": 9,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 11,
+      "kind": "chapter",
+      "title": "Terrain",
+      "start": 34,
+      "end": 37,
+      "number": 10,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 12,
+      "kind": "chapter",
+      "title": "The Nine Situations",
+      "start": 38,
+      "end": 44,
+      "number": 11,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 13,
+      "kind": "chapter",
+      "title": "The Attack By Fire",
+      "start": 45,
+      "end": 46,
+      "number": 12,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    },
+    {
+      "index": 14,
+      "kind": "chapter",
+      "title": "The Use Of Spies",
+      "start": 47,
+      "end": 49,
+      "number": 13,
+      "part": "",
+      "analyze": true,
+      "parts": []
+    }
+  ]
+}

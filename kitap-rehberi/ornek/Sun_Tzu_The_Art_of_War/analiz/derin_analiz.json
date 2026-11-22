@@ -1,0 +1,414 @@
+{
+  "what_author_wants": "Sun Tzu okurun, savaşın bir cesaret ya da onur gösterisi değil, devletin varlığını belirleyen bir akıl ve sorumluluk işi olduğunu anlamasını ister (s. 1). Ona göre zafer, savaş alanında değil, savaştan önceki değerlendirmede, bilgide ve doğru konumlanmada kazanılır (s. 3, 11). Yazar, kaba kuvvete başvurmadan, en az kayıpla ve en kısa sürede sonuç almanın en yüksek başarı olduğunu (s. 4, 7); bunun için hem rakibin hem de kendi tarafının gerçekçi biçimde tanınması gerektiğini (s. 9, 33) vurgular. Kitabın sonunda bu düşünceyi iki uyarıyla tamamlar: kararlar öfkeyle değil açık bir avantaj hesabıyla verilmeli (s. 42) ve bu hesap, ancak insanlardan elde edilen güncel bilgiyle doğru olabilir (s. 43).",
+  "assumptions": [
+    {
+      "assumption": "Savaşın sonucu büyük ölçüde önceden hesaplanabilir",
+      "explanation": "Beş etken, yedi soru ve ölçüm-hesap zinciri, sonucun koşullardan çıkarılabileceğini varsayar (s. 1–2, 11). Şans ve öngörülemezlik ikinci planda kalır."
+    },
+    {
+      "assumption": "Devletin varlığı ve çıkarı en üst değerdir",
+      "explanation": "Halkın acıları önemsenir ama esas ölçü devletin güvenliği ve hükümdara iyi hizmettir (s. 1, 32). Düşman tarafın halkının bedeli neredeyse hiç tartışılmaz (s. 5)."
+    },
+    {
+      "assumption": "İnsan davranışı koşullara göre öngörülebilir biçimde değişir",
+      "explanation": "Çaresizliğin cesaret, derinleşmenin dayanışma, ortak tehlikenin işbirliği doğurduğu kabul edilir (s. 35–37, 39); lider bu koşulları tasarlayabilir."
+    },
+    {
+      "assumption": "Aldatma meşru ve gerekli bir araçtır",
+      "explanation": "“Bütün savaşlar aldatmaya dayanır” ilkesi, rakibe ve hatta kendi askerlerine karşı görünüş yönetimini olağan kabul eder (s. 2, 37)."
+    },
+    {
+      "assumption": "Yetkin bir komutan, sahada hükümdardan bağımsız karar verebilmelidir",
+      "explanation": "Hükümdarın bilgisizce müdahalesi zararlı sayılır; zafer kesinse hükümdara rağmen savaşmak, değilse emre rağmen savaşmamak önerilir (s. 8–9, 23, 32)."
+    }
+  ],
+  "strongest_arguments": [
+    {
+      "argument": "Savaşmadan kazanmak, savaşarak kazanmaktan üstündür",
+      "why_strong": "Maliyet tablosu (s. 4–5) ve kuşatma örneğiyle (s. 7) desteklenir; kaynakları ve canları koruyan sonucun daha değerli olduğu sezgisel olarak da güçlüdür.",
+      "pages": "4–7"
+    },
+    {
+      "argument": "Zafer savaştan önce hesapla kazanılır",
+      "why_strong": "Kontrol edilebilir hazırlık ile kontrol edilemeyen fırsatı ayırması, karar vermede gerçekçi ve uygulanabilir bir yaklaşım sunar.",
+      "pages": "3, 10–11"
+    },
+    {
+      "argument": "Her yerde güçlü olmaya çalışan her yerde zayıftır",
+      "why_strong": "Basit bir aritmetiğe dayanır: düşman her noktayı savunmaya zorlanırsa her noktada azalır; bu mantık birçok rekabet alanında doğrulanabilir.",
+      "pages": "16"
+    },
+    {
+      "argument": "Bilgi ancak insanlardan elde edilir ve en değerli yatırımdır",
+      "why_strong": "Savaşın günlük bin ons gümüşlük maliyetiyle yüz onsluk bilgi bedeli karşılaştırılarak çarpıcı bir maliyet-fayda gerekçesi kurulur.",
+      "pages": "43"
+    },
+    {
+      "argument": "Öfkeyle verilen kararlar geri dönülmez yıkımlar doğurur",
+      "why_strong": "Duyguların geçici, yıkımın kalıcı olduğu karşıtlığı hem mantıksal hem ahlaki olarak ikna edicidir.",
+      "pages": "42"
+    }
+  ],
+  "weaknesses": [
+    {
+      "issue": "Ölçütler var, ağırlıklandırma yöntemi yok",
+      "explanation": "Beş etken ve yedi soru güçlü bir kontrol listesi sunar ama hangisinin ne kadar önemli olduğu, birbirleriyle çeliştiklerinde nasıl karar verileceği açıklanmaz. Uygulama büyük ölçüde okurun muhakemesine kalır."
+    },
+    {
+      "issue": "Aforizmalar çok, somut yöntem az",
+      "explanation": "Metin kısa, akılda kalıcı ilkeler ve benzetmelerle ilerler; “dolaylı hamle nasıl tasarlanır” ya da “zafer ne zaman kesindir” gibi sorulara somut bir prosedür sunmaz."
+    },
+    {
+      "issue": "Etik açıdan sorunlu öğütler",
+      "explanation": "Askerleri bilerek çaresizliğe sürüklemek, onları sahte haberlerle bilgisiz bırakmak, sızıntıya ölüm cezası ve suikast amaçlı istihbarat gibi öğütler savaş bağlamına özgüdür; gündelik hayata doğrudan taşınmaları tehlikelidir (s. 37, 39, 44–45)."
+    },
+    {
+      "issue": "Rakibin de aynı ilkeleri bildiği durum tartışılmaz",
+      "explanation": "Aldatma ve gizlilik, rakibin daha az bilgili olduğunu varsayar. İki tarafın da Sun Tzu'yu okuduğu bir durumda ne olacağı metinde ele alınmaz."
+    },
+    {
+      "issue": "Tarihsel ve teknik bağlam sınırlı",
+      "explanation": "Savaş arabaları, gong ve sancaklar, takımyıldız günleri gibi ayrıntılar antik koşullara aittir; ilkeler evrensel olsa da örneklerin bir kısmı bugün doğrudan uygulanamaz (s. 21, 41)."
+    }
+  ],
+  "contradictions": [
+    {
+      "tension": "Askerlerin iyiliğini gözetmek ile onları bilgisiz bırakıp çaresizliğe sürüklemek",
+      "explanation": "Yazar askerlerin iyiliğinin gözetilmesini ve onlara evlat gibi davranılmasını öğütler; aynı zamanda onları sahte görüntülerle şaşırtmayı ve kaçışı olmayan konumlara sokmayı önerir. Metin bu ikisini aynı amacın, yani ordunun bütünlüğünün araçları olarak görür; modern okur için ise belirgin bir gerilimdir.",
+      "pages": "32, 36–37"
+    },
+    {
+      "tension": "Hükümdara hizmet ile hükümdarın emirlerine uymamak",
+      "explanation": "General hükümdarın emirleriyle ordu toplar ve ona iyi hizmet etmekle yükümlüdür; ama bazı emirlere uyulmaması ve gerekirse hükümdara rağmen savaşılması da istenir. Yazar bunu daha yüksek bir sadakat (ülkenin çıkarı) olarak sunar.",
+      "pages": "19, 23, 32"
+    },
+    {
+      "tension": "Sabit etkenler ile sabit koşulun olmaması",
+      "explanation": "İlk bölüm beş “sabit” etkenden söz eder; altıncı bölüm ise savaşta sabit koşul olmadığını, suyun sabit bir şekli olmadığını söyler. Bu, ölçütlerin sabit ama durumların değişken olduğu biçiminde uzlaştırılabilir (yorum).",
+      "pages": "1, 18"
+    },
+    {
+      "tension": "Şefkatin erdem ve kusur olarak görülmesi",
+      "explanation": "Komutanın erdemleri arasında iyilikseverlik sayılır ve askerleri sevmek önerilir; ama adamları için aşırı kaygı beş tehlikeli kusurdan biridir ve otoritesiz şefkat askerleri şımartır. Mesele dozdur.",
+      "pages": "1, 24, 32"
+    }
+  ],
+  "deeper_meaning": [
+    "Kitabın yüzeyinde bir savaş kılavuzu vardır, ama derininde bir “yıkımı en aza indirme” felsefesi yatar. Sun Tzu'nun en çok övdüğü general, en çok savaşı kazanan değil, en az savaşarak ve en az kayıpla sonucu alan, bu yüzden de ne bilgelik ünü ne cesaret övgüsü toplayan kişidir (s. 11). Bu bakış, başarının görünmez olduğu, iyi yapılan işin çoğu zaman fark edilmediği bir ustalık anlayışıdır.",
+    "İkinci derin katman, kontrol ve kabullenme arasındaki dengedir. Yazar okura neyin kendi elinde (hazırlık, yenilmezlik, bilgi, duyguların denetimi) neyin elinde olmadığını (rakibin hatası, fırsatın zamanı) ayırmayı öğretir (s. 10). Bu, kibirli bir “her şeyi kontrol ederim” tutumu da, edilgen bir kadercilik de değildir; hazırlıklı bir bekleyiş ve fırsat gelince tereddütsüz eylemdir (s. 40).",
+    "Üçüncü katman, gerçeklikle ilişkiye dairdir. Kitap boyunca görünüş ile gerçeklik arasındaki fark işlenir: güçlü olan zayıf görünür, düzen düzensizlik görüntüsünün altına gizlenir, alçakgönüllü sözler saldırı hazırlığını örter (s. 2, 13, 27). Sun Tzu'nun okuru hem kendi görüntüsünü bilinçle yöneten hem de başkalarının görüntüsünün ardını okuyabilen biri olmaya çağırır. Bu nedenle kitabın son sözü bilgiye ve insanlara aittir: gerçeği ancak onu yaşayan insanlardan öğrenebiliriz (s. 43)."
+  ],
+  "relevance_today": "Kitabın askerî ayrıntılarının çoğu tarihseldir; ama altta yatan ilkeler bugün iş dünyasında, siyasette, sporda, müzakerede ve kişisel kararlarda sık sık başvurulan düşünme araçlarına dönüşmüştür. Maliyet bilinci, rekabette doğrudan çatışmadan kaçınma, kaynakları tek noktada yoğunlaştırma, koşullara göre plan değiştirme, liderin karakter kusurlarının örgüte etkisi ve güncel bilginin değeri, bugünün belirsiz ve hızlı değişen ortamlarında da geçerliliğini korur. Bununla birlikte aldatma ve insanları bilgisiz bırakma gibi öğütlerin günümüz etik ve hukuk normlarına göre süzülerek uyarlanması gerekir.",
+  "daily_life_ideas": [
+    "Önemli bir karardan önce kendi durumunu ve karşı tarafı birkaç somut ölçüte göre yazılı olarak karşılaştır.",
+    "Bir anlaşmazlıkta “kazanmak” yerine çatışmaya gerek bırakmayan bir çözüm ara.",
+    "Kontrol edebildiğin hazırlığa odaklan; sonucu belirleyecek fırsatı sabırla bekle.",
+    "Sınırlı zamanını ve enerjini her şeye dağıtmak yerine birkaç önceliğe yoğunlaştır.",
+    "Öfkeli olduğunda geri dönüşü olmayan kararları ertele.",
+    "Bilgiyi tahminle değil, işin içindeki insanlarla konuşarak topla."
+  ],
+  "lessons": [
+    {
+      "title": "Savaşmadan kazanmanın yolunu ara",
+      "idea": "En iyi sonuç, çatışmaya gerek kalmadan elde edilen sonuçtur; rakibi yok etmek yerine bütün hâlinde kazanmak daha değerlidir.",
+      "why_important": "Çatışma her iki tarafı da tüketir; kazanan bile kaynak, zaman ve ilişki kaybeder.",
+      "example": "İki departman bütçe için yarışırken ortak bir projeyle her ikisinin de hedefine ulaşmasını sağlayan bir yönetici.",
+      "application": "Bir anlaşmazlığa girmeden önce “bu sonucu hiç çatışmadan nasıl elde edebilirim?” sorusunu yaz ve en az iki seçenek üret.",
+      "pages": "7"
+    },
+    {
+      "title": "Önce hesap yap, sonra harekete geç",
+      "idea": "Savaşı kazanan, savaştan önce çok sayıda hesap yapandır; hesap yapmamak kesin yenilgidir.",
+      "why_important": "Plansız eylem kaynakları boşa harcar ve rakibe fırsat verir.",
+      "example": "Bir işletmenin yeni şube açmadan önce maliyet, talep ve rekabet analizini tamamlaması.",
+      "application": "Önemli kararlar için beş başlıklı kısa bir değerlendirme hazırla: amaç birliği, zamanlama, ortam, liderlik, süreç.",
+      "pages": "1–3"
+    },
+    {
+      "title": "Kendini ve rakibini tanı",
+      "idea": "İki tarafı da tanıyan yüz savaştan korkmaz; yalnızca kendini tanıyan yarı yarıya kazanır.",
+      "why_important": "Kör noktalar, en iyi planı bile geçersiz kılar.",
+      "example": "İş görüşmesine giden bir adayın hem kendi güçlü-zayıf yanlarını hem de şirketin ihtiyaçlarını araştırması.",
+      "application": "Bir hedef için kendi güçlü-zayıf yanlarını ve karşı tarafın ihtiyaçlarını ayrı sütunlarda listele.",
+      "pages": "9, 33"
+    },
+    {
+      "title": "Önce yenilmez ol, sonra fırsatı bekle",
+      "idea": "Yenilgiye karşı güvence senin elindedir; zafer fırsatını ise rakibin hatası verir.",
+      "why_important": "Kontrol edilebilir olana odaklanmak kaygıyı azaltır ve hata riskini düşürür.",
+      "example": "Bir yatırımcının önce acil durum fonu oluşturup sonra piyasadaki fırsatları kollaması.",
+      "application": "Bir hedefte önce “kaybetmemek için” yapman gerekenleri tamamla; ardından fırsat kriterlerini belirleyip bekle.",
+      "pages": "10"
+    },
+    {
+      "title": "Zaman en pahalı kaynaktır",
+      "idea": "Uzayan savaş kazananı bile tüketir; uzun seferden kazançlı çıkan ülke yoktur.",
+      "why_important": "Gecikme maliyetleri biriktirir, moral ve kaynakları aşındırır.",
+      "example": "Aylardır sürüncemede kalan bir projenin, kapsamı daraltılarak birkaç haftada tamamlanması.",
+      "application": "Uzayan bir işin için bir bitiş tarihi ve “yeterince iyi” ölçütü belirle.",
+      "pages": "4–6"
+    },
+    {
+      "title": "Güçlüden kaçın, zayıf noktaya yönel",
+      "idea": "Su yüksekten kaçıp aşağı akar; strateji de rakibin güçlü yanına değil zayıf yanına yönelir.",
+      "why_important": "Güçlü noktaya saldırmak en pahalı ve en az verimli yoldur.",
+      "example": "Büyük bir rakiple fiyatta yarışmak yerine onun ilgilenmediği bir müşteri ihtiyacına odaklanan küçük bir firma.",
+      "application": "Rekabet ettiğin alanda rakiplerinin ihmal ettiği bir ihtiyacı tespit et ve oraya odaklan.",
+      "pages": "15, 18"
+    },
+    {
+      "title": "Gücünü yoğunlaştır",
+      "idea": "Her yerde güçlü olmaya çalışan her yerde zayıftır; seçtiğin noktada üstün ol.",
+      "why_important": "Sınırlı kaynaklar dağıtıldığında hiçbir alanda fark yaratmaz.",
+      "example": "Bir öğrencinin aynı anda beş yeni beceri yerine tek bir beceriye üç ay odaklanması.",
+      "application": "Bu ay için en fazla üç öncelik seç; diğerlerini bilinçli olarak ertele.",
+      "pages": "16"
+    },
+    {
+      "title": "Başarılı yöntemi körü körüne tekrarlama",
+      "idea": "Bir kez kazandıran taktik bir daha kazandırmayabilir; yöntem koşullara göre değişmelidir.",
+      "why_important": "Rakipler ve koşullar öğrenir; tekrar eden yöntem öngörülebilir hâle gelir.",
+      "example": "Geçen yıl işe yarayan pazarlama kampanyasının bu yıl aynen tekrarlanıp başarısız olması.",
+      "application": "Her yeni durumda “bu sefer farklı olan ne?” sorusunu sorarak planını gözden geçir.",
+      "pages": "17–18"
+    },
+    {
+      "title": "Görünüşü bilinçle yönet",
+      "idea": "Algı, kararları belirler; güç ve niyetini erken açık etmemek avantaj sağlar.",
+      "why_important": "Karşı taraf senin hakkındaki algısına göre hareket eder.",
+      "example": "Bir pazarlıkta bütçe sınırını baştan açıklamayan bir alıcı.",
+      "application": "Kritik bir görüşmede neyi açıklayıp neyi saklı tutacağını önceden belirle; ama yalan söyleme.",
+      "pages": "2"
+    },
+    {
+      "title": "Doğrudan ve dolaylı hamleleri birleştir",
+      "idea": "Açık hamle süreci başlatır, beklenmedik hamle sonucu belirler; birleşimleri sonsuzdur.",
+      "why_important": "Yalnızca beklenen hamleleri yapan, kolayca öngörülür.",
+      "example": "Bir sunumda beklenen verilerin ardından dinleyiciyi şaşırtan bir müşteri hikâyesiyle kararı belirlemek.",
+      "application": "Bir hedef için bir “beklenen” bir de “beklenmedik” yol tasarla ve ikisini birlikte kullan.",
+      "pages": "12–13"
+    },
+    {
+      "title": "İnsanlardan fazlasını isteme, onları doğru konuma koy",
+      "idea": "Güç bireyleri zorlamaktan değil, onları ivme kazanacakları koşullara yerleştirmekten doğar.",
+      "why_important": "Aşırı yük tükenmişlik yaratır; doğru ortam kendiliğinden performans üretir.",
+      "example": "Bir yöneticinin ekibe daha fazla mesai yerine daha iyi araçlar ve net hedefler sağlaması.",
+      "application": "Kendi verimliliğini artırmak için iradeye değil ortama yatırım yap: dikkat dağıtıcıları kaldır, araçlarını düzenle.",
+      "pages": "14"
+    },
+    {
+      "title": "Ortak bir iletişim sistemi kur",
+      "idea": "Gong, davul ve sancaklar kalabalığı tek vücut yapar; kimse tek başına ilerleyip geri çekilemez.",
+      "why_important": "Büyüklük ancak açık ve ortak sinyallerle yönetilebilir.",
+      "example": "Bir ekibin herkesin anladığı basit bir öncelik renk kodu kullanması.",
+      "application": "Ekibinde ya da ailende sık yaşanan bir karışıklık için basit, ortak bir işaret ya da kural belirle.",
+      "pages": "12, 21"
+    },
+    {
+      "title": "Karşı tarafa bir çıkış yolu bırak",
+      "idea": "Kuşatılan orduya çıkış bırakılmalı, çaresiz düşman fazla sıkıştırılmamalıdır.",
+      "why_important": "Köşeye sıkışan taraf sonuna kadar direnir ve kayıp büyür.",
+      "example": "Bir tartışmada karşı tarafın onurunu koruyarak geri adım atmasına imkân veren bir uzlaşma önerisi.",
+      "application": "Bir anlaşmazlıkta karşı tarafın “yüzünü kurtaracağı” bir seçenek de sun.",
+      "pages": "22"
+    },
+    {
+      "title": "Kendi karakter kusurlarını tanı",
+      "idea": "Pervasızlık, korkaklık, aceleci öfke, aşırı onur hassasiyeti ve aşırı kaygı liderin yenilgisini hazırlar.",
+      "why_important": "Rakipler en çok kusurlarımızı kullanarak bizi yönlendirir.",
+      "example": "Eleştiriye aşırı alınan bir yöneticinin kışkırtılıp aceleci bir karar vermesi.",
+      "application": "Beş kusurdan sende en baskın olanı seç ve onu tetikleyen durumlar için bir “dur ve düşün” kuralı koy.",
+      "pages": "24"
+    },
+    {
+      "title": "Rakibin iyi niyetine değil kendi hazırlığına güven",
+      "idea": "Güvenlik, rakibin gelmeyeceği umuduna değil, saldırılmaz bir konum yaratmış olmaya dayanır.",
+      "why_important": "Umut bir strateji değildir; kötü senaryo gerçekleştiğinde hazırlık belirleyicidir.",
+      "example": "Verilerinin yedeğini düzenli alan bir çalışanın bilgisayarı bozulduğunda işini kaybetmemesi.",
+      "application": "Hayatındaki bir kritik risk için (sağlık, iş, veri) bir yedek plan oluştur.",
+      "pages": "24"
+    },
+    {
+      "title": "Şefkat ile disiplini dengele",
+      "idea": "İnsanlara önce insanca davranılmalı, ama kurallar tutarlı biçimde uygulanmalıdır; otoritesiz şefkat şımartır.",
+      "why_important": "Yalnızca sertlik bağlılığı, yalnızca hoşgörü düzeni yok eder.",
+      "example": "Çocuklarına sevgi gösteren ama koyduğu kurallarda tutarlı olan bir ebeveyn.",
+      "application": "Sorumlu olduğun bir ilişkide (ekip, aile) bir kuralı açıkça belirle ve hem nazik hem tutarlı biçimde uygula.",
+      "pages": "29, 32"
+    },
+    {
+      "title": "Öfkeyle karar verme",
+      "idea": "Öfke sevince dönebilir ama yıkılan şey geri gelmez; ancak açık bir avantaj varsa harekete geç.",
+      "why_important": "Duygusal kararlar çoğu zaman geri dönüşü olmayan kayıplar doğurur.",
+      "example": "Öfkeyle gönderilen bir e-postanın yıllık bir iş ilişkisini bitirmesi.",
+      "application": "Öfkeliyken verilecek kararlar için 24 saat bekleme kuralı koy.",
+      "pages": "42"
+    },
+    {
+      "title": "Bilgiye yatırım yap",
+      "idea": "Önceden bilgi başarının kaynağıdır ve ancak insanlardan elde edilir; bilgiye küçük harcamayı esirgemek büyük kayıplara yol açar.",
+      "why_important": "Eksik bilgiyle verilen büyük kararlar, bilgi toplamanın maliyetinden çok daha pahalıya mal olur.",
+      "example": "Bir ev almadan önce mahallede yaşayan insanlarla konuşan bir alıcının gizli sorunları önceden öğrenmesi.",
+      "application": "Bir sonraki büyük kararından önce o konuyu yaşamış en az üç kişiyle konuş.",
+      "pages": "43–45"
+    }
+  ],
+  "start_doing": [
+    "Önemli kararlardan önce kısa, yazılı bir durum değerlendirmesi yapmak (beş etken).",
+    "Rakibin ya da karşı tarafın bakış açısını ayrı bir sütunda düşünmek.",
+    "Enerjini birkaç önceliğe yoğunlaştırmak.",
+    "Hedefe giden “beklenmedik” yolları da araştırmak.",
+    "Bilgiyi doğrudan işin içindeki insanlardan toplamak."
+  ],
+  "stop_doing": [
+    "Öfkeli ya da kırgınken geri dönüşü olmayan kararlar vermek.",
+    "Her alanda aynı anda güçlü olmaya çalışmak.",
+    "Bir kez işe yarayan yöntemi sorgulamadan tekrarlamak.",
+    "Karşı tarafı köşeye sıkıştırıp çıkış yolu bırakmamak.",
+    "Kötü senaryonun gerçekleşmeyeceğini umarak hazırlığı ertelemek."
+  ],
+  "think_differently": [
+    "Başarıyı kazanılan çatışmaların sayısıyla değil, gereksiz kılınan çatışmalarla ölç.",
+    "Hazırlığı “kontrol edebildiğim” alan, fırsatı “bekleyeceğim” alan olarak gör.",
+    "Zamanı ücretsiz değil, her gün maliyet üreten bir kaynak olarak düşün.",
+    "Başkalarının söylediklerinden çok davranışlarındaki işaretlere bak.",
+    "Liderliği bir statü değil, sonuçlardan sorumlu olmak olarak düşün."
+  ],
+  "habits_skills": [
+    {
+      "name": "Beş etken kontrol listesi",
+      "description": "Kararları amaç birliği, zamanlama, ortam, liderlik ve süreç açısından sistemli biçimde değerlendirme alışkanlığı.",
+      "how_to": "Önemli her karar için beş satırlık bir not yaz; her başlıkta kendi durumunu ve karşı tarafı 1–5 arasında puanla."
+    },
+    {
+      "name": "İşaret okuma",
+      "description": "İnsanların ve durumların davranışsal sinyallerini fark etme becerisi.",
+      "how_to": "Bir hafta boyunca toplantı ve görüşmelerde söylenenle yapılan arasındaki farkları bir deftere not et."
+    },
+    {
+      "name": "Öfke molası",
+      "description": "Duygusal tepki ile karar arasına zaman koyma alışkanlığı.",
+      "how_to": "Öfkeli olduğunda yazdığın mesajı taslakta bırak; 24 saat sonra yeniden okuyup karar ver."
+    },
+    {
+      "name": "Öncelik yoğunlaştırma",
+      "description": "Sınırlı kaynakları en etkili noktaya toplama becerisi.",
+      "how_to": "Her hafta başında en fazla üç öncelik belirle ve takvimini önce onlara göre doldur."
+    },
+    {
+      "name": "Bilgi ağı kurma",
+      "description": "Güvenilir, çeşitli kaynaklardan güncel bilgi toplama alışkanlığı.",
+      "how_to": "Alanındaki farklı rollerden (müşteri, rakip, uzman) en az birer kişiyle düzenli konuşma fırsatları yarat."
+    },
+    {
+      "name": "Senaryo düşüncesi",
+      "description": "Avantaj ve dezavantajı birlikte tartma becerisi.",
+      "how_to": "Her plan için bir “en iyi”, bir “en kötü” ve bir “en olası” senaryo yaz ve her biri için ne yapacağını belirle."
+    }
+  ],
+  "recommendations": [
+    {
+      "action": "Kararlarını yazılı değerlendirmeyle başlat",
+      "detail": "Kitabın beş etken ve yedi soru çerçevesini kendi alanına uyarlayıp önemli kararlarda kısa bir değerlendirme formu olarak kullan."
+    },
+    {
+      "action": "Çatışmadan önce alternatifleri tüket",
+      "detail": "Rekabet ya da anlaşmazlıkta doğrudan çatışmayı son seçenek yap; önce planları bozmayı, ittifakları ve uzlaşmayı dene."
+    },
+    {
+      "action": "Kaynaklarını tek noktada topla",
+      "detail": "Projelerini, zamanını ve bütçeni dağıtmak yerine en etkili olacağın alana yoğunlaştır."
+    },
+    {
+      "action": "Bilgiye bütçe ayır",
+      "detail": "Büyük kararlardan önce araştırmaya, uzman görüşüne ve sahadaki insanlarla konuşmaya zaman ve para ayır."
+    },
+    {
+      "action": "Kusurlarını kişisel bir risk listesine dönüştür",
+      "detail": "Beş tehlikeli kusurdan sende baskın olanları belirle ve bunları tetikleyen durumlar için önceden kurallar koy."
+    },
+    {
+      "action": "Başarılı yöntemleri düzenli gözden geçir",
+      "detail": "Her çeyrekte işe yarayan yöntemlerini “koşullar değişti mi?” sorusuyla yeniden değerlendir."
+    }
+  ],
+  "seven_day_plan": [
+    {
+      "day": 1,
+      "theme": "Hesap: durumu ölç",
+      "tasks": [
+        "Şu an üzerinde çalıştığın en önemli hedefi seç.",
+        "Beş etkene göre (amaç birliği, zamanlama, ortam, liderlik, süreç) kendi durumunu yaz.",
+        "Aynı başlıklarla karşı tarafı ya da engelleri değerlendir."
+      ],
+      "reflection": "Hangi başlıkta en zayıfım ve bunu değiştirebilir miyim?",
+      "related_chapters": "Bölüm 1"
+    },
+    {
+      "day": 2,
+      "theme": "Maliyet: zamanın bedeli",
+      "tasks": [
+        "Uzayan bir işini ya da kararını belirle.",
+        "Bu gecikmenin sana maliyetini (zaman, para, enerji) tahmin et.",
+        "Bir bitiş tarihi ve “yeterince iyi” ölçütü koy."
+      ],
+      "reflection": "Neyi mükemmelleştirmeye çalışırken zaman kaybediyorum?",
+      "related_chapters": "Bölüm 2"
+    },
+    {
+      "day": 3,
+      "theme": "Savaşmadan kazanmak",
+      "tasks": [
+        "Hayatındaki bir anlaşmazlığı ya da rekabeti seç.",
+        "Çatışmaya girmeden sonuca ulaşmanın en az iki yolunu yaz.",
+        "Karşı taraf için bir “çıkış yolu” seçeneği hazırla."
+      ],
+      "reflection": "Bu durumda “kazanmak” gerçekten ne anlama geliyor?",
+      "related_chapters": "Bölüm 3, 7"
+    },
+    {
+      "day": 4,
+      "theme": "Yenilmezlik ve hazırlık",
+      "tasks": [
+        "Hedefinle ilgili en büyük riski belirle.",
+        "Bu risk gerçekleşirse zararı sınırlayacak bir önlem al.",
+        "Fırsat geldiğinde harekete geçmek için ölçütlerini yaz."
+      ],
+      "reflection": "Neyi kontrol edebiliyorum, neyi beklemem gerekiyor?",
+      "related_chapters": "Bölüm 4, 8"
+    },
+    {
+      "day": 5,
+      "theme": "Yoğunlaşma ve zayıf nokta",
+      "tasks": [
+        "Bu haftaki tüm işlerini listele ve en fazla üçünü seç.",
+        "Diğerlerini bilinçli olarak ertele ya da devret.",
+        "Hedefinde rakiplerin ya da engellerin “zayıf noktasını” belirle."
+      ],
+      "reflection": "Enerjimi nerede dağıtıyorum?",
+      "related_chapters": "Bölüm 5, 6"
+    },
+    {
+      "day": 6,
+      "theme": "Gözlem ve bilgi",
+      "tasks": [
+        "Hedefinle ilgili deneyimli iki kişiyle konuş.",
+        "Gün boyunca söylenenle yapılan arasındaki farkları not et.",
+        "Öğrendiklerine göre planında bir şeyi değiştir."
+      ],
+      "reflection": "Hangi varsayımım bugün yanlış çıktı?",
+      "related_chapters": "Bölüm 9, 13"
+    },
+    {
+      "day": 7,
+      "theme": "Lider olarak kendini değerlendir",
+      "tasks": [
+        "Beş tehlikeli kusurdan sende en baskın olanı belirle.",
+        "Onu tetikleyen durumlar için bir “dur ve düşün” kuralı yaz.",
+        "Haftayı gözden geçir ve gelecek hafta için tek bir odak seç."
+      ],
+      "reflection": "Öfkeyle ya da aceleyle verdiğim bir kararı nasıl farklı verebilirdim?",
+      "related_chapters": "Bölüm 8, 10, 12"
+    }
+  ]
+}

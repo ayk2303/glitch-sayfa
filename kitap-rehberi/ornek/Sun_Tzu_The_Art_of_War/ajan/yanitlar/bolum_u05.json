@@ -1,0 +1,59 @@
+{
+  "title_tr": "Taktik Düzenlemeler",
+  "main_topic": "Bölüm, önce yenilmez bir konuma geçip sonra düşmanın verdiği fırsatı bekleme ilkesini anlatır. Savunma ile saldırının ilişkisi, gösterişsiz ve hatasız kazanılan zaferin değeri ve zaferi ölçüm-hesap zinciriyle hazırlayan askerî yöntem ele alınır.",
+  "purpose": "Yazar, zaferin kontrol edilebilir kısmı ile kontrol edilemeyen kısmını ayırmak ister. Kişinin kendi elinde olan şey yenilmezliktir; zafer fırsatı ise düşmanın hatasından doğar. Bu nedenle usta komutanın önce kendini güvenceye alması, ardından hatasız ve hesaplı bir biçimde kazanması gerektiğini gösterir.",
+  "summary_paragraphs": [
+    "Sun Tzu, eski çağların iyi savaşçılarının önce kendilerini yenilgi ihtimalinin ötesine yerleştirdiklerini, ardından düşmanı yenme fırsatını beklediklerini anlatır (s. 10). Yenilgiye karşı kendini güvenceye almak kişinin kendi elindedir; düşmanı yenme fırsatını ise düşmanın kendisi verir. Bu yüzden iyi savaşçı yenilmeyeceğinden emin olabilir ama düşmanı yeneceğinden emin olamaz. Yazar bunu bir deyişle özetler: insan nasıl kazanılacağını bilip yine de bunu yapamayabilir (s. 10).",
+    "Ardından savunma ile saldırı ilişkilendirilir. Yenilgiye karşı güvence savunma taktiklerini, düşmanı yenebilme yeteneği ise saldırıyı gerektirir. Savunmada kalmak gücün yetersiz olduğunu, saldırmak ise gücün fazla olduğunu gösterir (s. 10). Savunmada usta olan general toprağın en gizli derinliklerine saklanır; saldırıda usta olan göğün en yüksek noktasından şimşek gibi iner. Böylece bir yandan kendini koruma yeteneği, öte yandan eksiksiz bir zafer elde edilir (s. 10).",
+    "Yazar, gerçek ustalığın gösterişle karıştırılmaması gerektiğini vurgular. Zaferi ancak sıradan insanların da görebildiği bir anda görmek mükemmelliğin doruğu değildir; savaşıp kazandığınızda bütün imparatorluğun “Aferin!” demesi de değildir. Sonbahar kılını kaldırmak güç göstergesi, güneşi ve ayı görmek keskin bakış, gök gürültüsünü duymak keskin kulak göstergesi değildir (s. 10). Eskilerin akıllı savaşçı dediği kişi yalnızca kazanan değil, kolay kazanmada ustalaşandır; bu yüzden zaferleri ona ne bilgelik ünü ne de cesaret övgüsü getirir. Savaşlarını hata yapmayarak kazanır; hata yapmamak zaferi kesinleştirir, çünkü zaten yenilmiş bir düşmanı fethetmek anlamına gelir (s. 11).",
+    "Usta savaşçı yenilgiyi imkânsız kılan bir konuma geçer ve düşmanı yenme anını kaçırmaz. Muzaffer stratejist zafer kazanıldıktan sonra savaşa girer; yenilgiye mahkûm olan ise önce savaşır, sonra zafer arar (s. 11). Kusursuz lider ahlak yasasını geliştirir, yönteme ve disipline sıkıca bağlı kalır; böylece başarıyı kontrol etmek onun elindedir (s. 11). Askerî yöntem beş basamaklı bir zincirdir: ölçüm, nicelik tahmini, hesap, olasılıkları tartma ve zafer. Ölçüm yerden (arazi) doğar; tahmin ölçümden, hesap tahminden, olasılıkları tartma hesaptan, zafer de olasılıkları tartmaktan doğar (s. 11). Bölüm iki imgeyle biter: muzaffer ordu bozguna uğramış orduya karşı terazide bir tek tanenin karşısına konmuş bir libre ağırlık gibidir; fethedenin hücumu, bin kulaç derinliğindeki bir uçuruma boşalan birikmiş sular gibidir (s. 11)."
+  ],
+  "key_points": [
+    {"point": "Önce yenilmez ol, sonra fırsatı bekle", "explanation": "Eski ustalar önce kendilerini yenilgiden korur, ardından düşmanın açığını beklerdi.", "pages": "10"},
+    {"point": "Yenilmezlik sende, zafer fırsatı düşmandadır", "explanation": "Kendini güvenceye almak senin elindedir; fırsatı ise düşmanın hatası yaratır. Bu yüzden zafer garanti edilemez, yenilgi önlenebilir.", "pages": "10"},
+    {"point": "Savunma ve saldırı güç durumuna bağlıdır", "explanation": "Güç yetersizse savunma, fazlaysa saldırı uygundur; usta savunmada gizlenir, saldırıda yukarıdan iner.", "pages": "10"},
+    {"point": "Gerçek ustalık gösterişsizdir", "explanation": "Herkesin göreceği zafer ya da alkışlanan kahramanlık mükemmelliğin ölçüsü değildir; usta kolay kazanır ve bu yüzden övgü toplamaz.", "pages": "10–11"},
+    {"point": "Zafer hata yapmamakla kazanılır", "explanation": "Hatasız hareket eden, zaten yenilmiş bir düşmanı yener; zafer savaştan önce hazırlanmıştır.", "pages": "11"},
+    {"point": "Önce kazan, sonra savaş", "explanation": "Muzaffer stratejist savaşa zafer kesinleşince girer; kaybeden önce savaşır, sonra zafer arar.", "pages": "11"},
+    {"point": "Zafer bir ölçüm ve hesap zinciridir", "explanation": "Arazi ölçümü → nicelik tahmini → hesap → olasılıkları tartma → zafer.", "pages": "11"}
+  ],
+  "examples": [
+    {"title": "Sonbahar kılı, güneş ve gök gürültüsü", "description": "Bir sonbahar kılını kaldırmak güç, güneşi ve ayı görmek keskin göz, gök gürültüsünü duymak keskin kulak göstergesi değildir.", "purpose": "Herkesin yapabildiği şeylerin ustalık sayılmayacağını; gerçek becerinin görünmeyeni görmek olduğunu anlatmak.", "pages": "10"},
+    {"title": "Toprağın derinliği ve göğün doruğu", "description": "Savunmada usta olan toprağın en gizli derinliklerine saklanır; saldırıda usta olan göğün en yüksek noktasından şimşek gibi çakar.", "purpose": "Savunmada görünmezliği, saldırıda ani ve karşı konulamaz hareketi imgelemek.", "pages": "10"},
+    {"title": "Terazi ve uçuruma boşalan sular", "description": "Muzaffer ordu bozguna uğramış orduya karşı bir libre ile bir tane gibidir; hücumu bin kulaçlık uçuruma boşalan birikmiş sulara benzer.", "purpose": "Doğru hazırlanmış bir konumun yarattığı ezici üstünlüğü göstermek.", "pages": "11"}
+  ],
+  "key_messages": [
+    "Kontrol edebildiğin şeye odaklan: önce kendini yenilmez kıl.",
+    "Zaferi düşmanın hatası doğurur; o anı kaçırma.",
+    "Gerçek başarı sessiz, hatasız ve hesaplıdır; alkış ölçü değildir.",
+    "Savaşa zafer hazırlandıktan sonra gir.",
+    "Ölçüm ve hesap zinciri zaferin altyapısıdır."
+  ],
+  "concepts": [
+    {"term": "Taktik düzenleme", "original_term": "tactical dispositions", "definition": "Kuvvetlerin yenilgiyi imkânsız kılacak ve fırsat geldiğinde saldırıya geçecek biçimde konumlandırılması.", "pages": "10"},
+    {"term": "Yenilgiye karşı güvence", "original_term": "security against defeat", "definition": "Kişinin kendi elinde olan, savunmayla sağlanan yenilmezlik durumu.", "pages": "10"},
+    {"term": "Askerî yöntemin beş basamağı", "original_term": "Measurement, Estimation of quantity, Calculation, Balancing of chances, Victory", "definition": "Araziden başlayıp zafere uzanan ölçüm, tahmin, hesap ve olasılık tartma zinciri.", "pages": "11"},
+    {"term": "Kolay kazanmak", "original_term": "excels in winning with ease", "definition": "Zaferi büyük çatışmalarla değil, hatasız hazırlık ve doğru konumla elde etmek.", "pages": "11"}
+  ],
+  "people": [
+    {"name": "Eski çağların iyi savaşçıları", "role": "Önce yenilmez olup sonra fırsat bekleyen örnek alınacak ustalar.", "pages": "10"},
+    {"name": "Kusursuz lider (consummate leader)", "role": "Ahlak yasasını geliştiren, yöntem ve disipline bağlı kalarak başarıyı kontrol eden komutan.", "pages": "11"}
+  ],
+  "events": [],
+  "simple_explanations": [
+    {"idea": "Yenilmezlik sende, zafer fırsatı rakipte", "everyday_example": "Bir satranç oyuncusu önce kendi şahını güvenceye alır ve taşlarını sağlam bir düzene koyar; kazanmak için ise rakibin bir hata yapmasını bekler. Kendi hatanı önleyebilirsin, ama rakibin hatasını sen yaratamazsın."},
+    {"idea": "Önce kazan, sonra savaş", "everyday_example": "Sınava çalışıp konuları önceden sağlamlaştıran öğrenci, sınava girdiğinde sonucu büyük ölçüde zaten belirlemiştir. Hazırlıksız giren ise sınav sırasında şansını arar."}
+  ],
+  "easily_missed": [
+    {"detail": "Yazar savunmayı zayıflık, saldırıyı güç bolluğu ile ilişkilendirir; savunma bir utanç değil, gücün durumuna uygun bir tercih olarak sunulur.", "pages": "10"},
+    {"detail": "Usta savaşçının zaferleri ona ne bilgelik ünü ne cesaret övgüsü getirir; çünkü kolay kazandığı için zafer sıradan görünür.", "pages": "11"},
+    {"detail": "Beş basamaklı yöntem zinciri “yer” (Earth) ile başlar; bu, birinci bölümdeki beş etkenden birine doğrudan bağlanır.", "pages": "11"}
+  ],
+  "short_quotes": [
+    {"text": "the victorious strategist only seeks battle after the victory has been won", "translation": "muzaffer stratejist ancak zafer kazanıldıktan sonra savaş arar", "pages": "11"}
+  ],
+  "connections_previous": "Bir önceki bölüm savaşmadan kazanmayı ve “kendini ve düşmanı tanımayı” öğütlemişti. Bu bölüm, kendini tanımanın pratik sonucunu gösterir: önce kendi tarafını yenilmez kılmak.",
+  "connections_next": "Bölüm, birikmiş suların uçuruma boşalması imgesiyle konumun yarattığı gücü anlatarak biter; bir sonraki bölüm bu gücün kaynağını, yani “enerji”yi ve doğrudan-dolaylı yöntemlerin birleşimini inceler.",
+  "analyst_comment": "Bölümün en değerli fikri, kontrol edilebilir olanla edilemeyeni ayırmasıdır; bu ayrım bugün risk yönetimi ve kişisel karar verme açısından da çok öğreticidir. “Hata yapmayarak kazanmak” düşüncesi ise başarının görünmez hazırlıkta yattığını hatırlatır. Sınırlılığı, ölçüm-hesap zincirinin nasıl uygulanacağının ayrıntılandırılmamasıdır: metin bir zihniyet sunar, ama hesap tekniklerini açıklamaz. Ayrıca “savunma güç yetersizliğini gösterir” hükmü, kitabın başka yerlerinde övülen sabır ve bekleme stratejileriyle birlikte okunmalıdır.",
+  "coverage_note": ""
+}

@@ -1,0 +1,20 @@
+{
+  "kitap": "Sun Tzu on the Art of War",
+  "yazar": "Sun Tzu",
+  "kaynak_sayfa": 49,
+  "okunabilen_sayfa": 48,
+  "ocr_sayfalari": [
+    10,
+    24
+  ],
+  "okunamayan_sayfalar": [],
+  "bos_sayfalar": [
+    3
+  ],
+  "analiz_edilen_birim": 13,
+  "bolum_sayisi": 13,
+  "rehber_sayfa": 89,
+  "dogrulama": "geçti",
+  "sure": "0 dk 1 sn",
+  "cikti": "ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf"
+}

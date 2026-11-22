@@ -1,0 +1,15 @@
+{
+  "title": "Sun Tzu on the Art of War",
+  "title_tr": "Sun Tzu: Savaş Sanatı",
+  "subtitle": "The Oldest Military Treatise in the World",
+  "author": "Sun Tzu",
+  "translator": "Lionel Giles, M.A.",
+  "publication_info": "Çince aslından İngilizceye çeviri (Lionel Giles, 1910). Bu baskı, Giles'ın yorumlu tam çalışmasından ayrılmış yorumsuz temel metindir; kamu malıdır.",
+  "book_language": "İngilizce (Çince aslından çeviri)",
+  "genre": "strateji_ve_askeri",
+  "is_fiction": false,
+  "field": "Askerî strateji, liderlik ve karar verme",
+  "one_line": "Savaşı bir devletin ölüm-kalım meselesi olarak gören ve zaferi kaba kuvvette değil; hesapta, bilgide, aldatmada, esneklikte ve mümkünse hiç savaşmadan kazanmakta arayan on üç bölümlük kısa bir strateji kılavuzu.",
+  "era_context": "Kitap kendini başlık sayfasında “dünyanın en eski askerî incelemesi” olarak tanıtır. Metin; savaş arabalarıyla yürüyen orduların, Wu ve Yueh gibi birbirine düşman devletlerin, feodal prenslerin ve hükümdar adına ordu yöneten generallerin dünyasını anlatır. Geleneksel olarak Antik Çin'in Doğu Zhou döneminde (yaklaşık MÖ 5. yüzyıl) yazıldığı kabul edilir; kesin tarihi ve yazarın kimliği tartışmalıdır (genel bilgi, kitapta yer almaz).",
+  "reading_notes": "Rehber, Giles çevirisinin yorumsuz İngilizce metnine dayanır; çeviri dili 1910 İngilizcesidir. Metin kısa, numaralı paragraflar hâlinde ilerler. İki sayfa (s. 6, 20) taranmış görüntü olduğu için OCR ile okunmuştur ve okunuşlar metinle tutarlıdır."
+}

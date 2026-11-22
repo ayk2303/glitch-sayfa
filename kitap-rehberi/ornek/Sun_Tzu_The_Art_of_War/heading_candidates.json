@@ -1,0 +1,178 @@
+[
+  {
+    "pdf_page": 1,
+    "label": null,
+    "max_size": 24.0,
+    "big_lines": [
+      "ON THE ART OF WAR"
+    ],
+    "pattern_lines": [],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 4,
+    "label": "iv",
+    "max_size": 18.0,
+    "big_lines": [
+      "CONTENTS"
+    ],
+    "pattern_lines": [],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 5,
+    "label": "1",
+    "max_size": 18.0,
+    "big_lines": [
+      "Laying Plans"
+    ],
+    "pattern_lines": [
+      "CHAPTER I"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 8,
+    "label": "4",
+    "max_size": 18.0,
+    "big_lines": [
+      "Waging War"
+    ],
+    "pattern_lines": [
+      "CHAPTER II"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 11,
+    "label": "7",
+    "max_size": 18.0,
+    "big_lines": [
+      "Attack By Stratagem"
+    ],
+    "pattern_lines": [
+      "CHAPTER III"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 14,
+    "label": "10",
+    "max_size": 18.0,
+    "big_lines": [
+      "Tactical Dispositions"
+    ],
+    "pattern_lines": [
+      "CHAPTER IV"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 16,
+    "label": "12",
+    "max_size": 18.0,
+    "big_lines": [
+      "Energy"
+    ],
+    "pattern_lines": [
+      "CHAPTER V"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 19,
+    "label": "15",
+    "max_size": 18.0,
+    "big_lines": [
+      "Weak Points And Strong"
+    ],
+    "pattern_lines": [
+      "CHAPTER VI"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 23,
+    "label": "19",
+    "max_size": 18.0,
+    "big_lines": [
+      "Maneuvering"
+    ],
+    "pattern_lines": [
+      "CHAPTER VII"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 27,
+    "label": "23",
+    "max_size": 18.0,
+    "big_lines": [
+      "Variation In Tactics"
+    ],
+    "pattern_lines": [
+      "CHAPTER VIII"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 29,
+    "label": "25",
+    "max_size": 18.0,
+    "big_lines": [
+      "The Army On The March"
+    ],
+    "pattern_lines": [
+      "CHAPTER IX"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 34,
+    "label": "30",
+    "max_size": 18.0,
+    "big_lines": [
+      "Terrain"
+    ],
+    "pattern_lines": [
+      "CHAPTER X"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 38,
+    "label": "34",
+    "max_size": 18.0,
+    "big_lines": [
+      "The Nine Situations"
+    ],
+    "pattern_lines": [
+      "CHAPTER XI"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 45,
+    "label": "41",
+    "max_size": 18.0,
+    "big_lines": [
+      "The Attack By Fire"
+    ],
+    "pattern_lines": [
+      "CHAPTER XII"
+    ],
+    "body_size": 10.5
+  },
+  {
+    "pdf_page": 47,
+    "label": "43",
+    "max_size": 18.0,
+    "big_lines": [
+      "The Use Of Spies"
+    ],
+    "pattern_lines": [
+      "CHAPTER XIII"
+    ],
+    "body_size": 10.5
+  }
+]

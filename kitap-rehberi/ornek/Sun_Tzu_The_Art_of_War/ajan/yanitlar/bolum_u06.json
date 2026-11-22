@@ -1,0 +1,60 @@
+{
+  "title_tr": "Enerji",
+  "main_topic": "Bölüm, büyük orduların nasıl yönetileceğini ve savaş gücünün nasıl “enerjiye” dönüştürüleceğini anlatır. Örgütlenme ve işaretleşme, doğrudan ve dolaylı yöntemlerin sonsuz birleşimi, zamanlama ve karar anı, görünürdeki düzensizliğin arkasındaki düzen ve bireylerden değil konumdan doğan toplu güç ele alınır.",
+  "purpose": "Yazar, gücün yalnızca asker sayısından değil, kuvvetlerin örgütlenmesinden, doğru anda serbest bırakılmasından ve elverişli bir konumun yarattığı ivmeden doğduğunu göstermek ister.",
+  "summary_paragraphs": [
+    "Sun Tzu'ya göre büyük bir kuvveti yönetmek, birkaç kişiyi yönetmekle aynı ilkeye dayanır: mesele sayıları bölümlere ayırmaktır. Büyük bir orduyla savaşmak da küçük bir orduyla savaşmaktan farklı değildir; mesele işaret ve sinyal sistemleri kurmaktır (s. 12). Bütün ordunun düşman saldırısına sarsılmadan dayanması doğrudan ve dolaylı manevralarla; ordunun darbesinin bir yumurtaya çarpan bileği taşı gibi olması ise zayıf ve güçlü noktalar bilgisiyle sağlanır (s. 12).",
+    "Bölümün merkezinde doğrudan (direct) ve dolaylı (indirect) yöntemler vardır. Her çatışmada doğrudan yöntem savaşa girmek için kullanılabilir, ama zaferi güvenceye almak için dolaylı yöntemler gerekir (s. 12). Dolaylı taktikler gök ve yer kadar tükenmez, ırmaklar kadar sonsuzdur; güneş ve ay gibi biter ve yeniden başlar, mevsimler gibi geçip yeniden gelir. Yazar bunu birleşim örnekleriyle açıklar: yalnızca beş müzik notası vardır ama birleşimleri sayısız ezgi üretir; beş ana renk (mavi, sarı, kırmızı, beyaz, siyah) sayısız ton, beş temel tat (ekşi, acı, tuzlu, tatlı, buruk) sayısız lezzet verir (s. 12–13). Savaşta da yalnızca iki saldırı yöntemi vardır, ama birleşimleri sonu gelmeyen bir manevralar dizisi doğurur; doğrudan ve dolaylı birbirine dönüşür, tıpkı bir çember üzerinde dönmek gibi hiç bitmez (s. 13).",
+    "Yazar daha sonra gücün serbest bırakılış anını anlatır. Birliklerin hücumu, taşları bile yuvarlayan bir sel gibidir; karar anının niteliği, avını vurmak için tam zamanında pike yapan bir şahine benzer. Bu yüzden iyi savaşçı hücumunda korkunç, kararında çabuktur. Enerji gerilen bir arbaleta, karar ise tetiğin bırakılmasına benzetilir (s. 13). Savaşın karmaşası içinde görünürde düzensizlik olabilir ama gerçek bir düzensizlik yoktur; düzen başsız kuyruksuz görünse bile yenilgiye karşı dayanıklıdır. Taklit edilen düzensizlik kusursuz disiplini, taklit edilen korku cesareti, taklit edilen zayıflık gücü gerektirir. Düzeni düzensizlik görüntüsünün altına gizlemek alt bölümlere ayırma meselesi; cesareti çekingenlik görüntüsüyle örtmek gizli bir enerji birikimi; gücü zayıflıkla maskelemek ise taktik düzenlemelerle yapılır (s. 13). Düşmanı hareket hâlinde tutmayı bilen kişi aldatıcı görüntüler sürdürür ve düşman bu görüntülere göre davranır; düşman kapsın diye bir şeyi feda eder, yemlerle onu yürütür ve seçkin birliklerle pusuda bekler (s. 13).",
+    "Son sayfada bireysel çabadan toplu enerjiye geçilir. Akıllı savaşçı birleşik enerjinin etkisine bakar ve bireylerden fazlasını istemez; bu yüzden doğru insanları seçip birleşik enerjiyi kullanabilir (s. 14). Birleşik enerjiyi kullandığında savaşçıları yuvarlanan kütükler ya da taşlar gibi olur: kütük ve taş düz zeminde hareketsiz kalır, eğimde harekete geçer; köşeliyse durur, yuvarlaksa yuvarlanır. İyi savaşçıların ürettiği enerji, binlerce ayak yükseklikteki bir dağdan yuvarlanan yuvarlak bir taşın ivmesi gibidir (s. 14)."
+  ],
+  "key_points": [
+    {"point": "Büyük ordu, örgütlenme ve işaretleşmeyle küçük ordu gibi yönetilir", "explanation": "Sayıları birimlere bölmek ve işaret-sinyal sistemi kurmak, büyüklüğün yarattığı karmaşayı çözer.", "pages": "12"},
+    {"point": "Doğrudan yöntemle çatışmaya girilir, dolaylı yöntemle kazanılır", "explanation": "Açık çatışma savaşı başlatır; beklenmedik, dolaylı hamleler sonucu belirler.", "pages": "12"},
+    {"point": "Az sayıda öğe sonsuz birleşim üretir", "explanation": "Beş nota, beş renk, beş tat gibi doğrudan ve dolaylı yöntemin birleşimleri de tükenmez; yaratıcılık birleşimdedir.", "pages": "12–13"},
+    {"point": "Güç birikimi ve zamanlama birlikte çalışır", "explanation": "Enerji gerilmiş arbalet, karar tetiğin bırakılmasıdır; iyi savaşçı hücumda korkunç, kararda çabuktur.", "pages": "13"},
+    {"point": "Görünür düzensizlik gerçek düzen gerektirir", "explanation": "Düzensizlik, korku ve zayıflık taklidi ancak gerçek disiplin, cesaret ve güçle yapılabilir.", "pages": "13"},
+    {"point": "Düşman görüntülerle yönlendirilir", "explanation": "Aldatıcı görüntüler ve yemlerle düşman hareket ettirilir, sonra pusuya düşürülür.", "pages": "13"},
+    {"point": "Güç bireylerden değil konumdan doğar", "explanation": "Akıllı savaşçı bireylerden fazlasını istemez; askerleri, yokuş aşağı yuvarlanan taşlar gibi ivme kazanacakları bir konuma yerleştirir.", "pages": "14"}
+  ],
+  "examples": [
+    {"title": "Yumurtaya çarpan bileği taşı", "description": "Ordunun darbesi, zayıf ve güçlü noktalar bilgisiyle bir yumurtaya çarpan bileği taşı kadar etkili olabilir.", "purpose": "Güçlüyü zayıfa yöneltmenin ezici etkisini göstermek.", "pages": "12"},
+    {"title": "Beş nota, beş renk, beş tat", "description": "Sınırlı sayıdaki temel öğenin birleşimleri sayısız ezgi, ton ve lezzet üretir.", "purpose": "İki temel saldırı yönteminin de sonsuz manevra doğurabileceğini anlatmak.", "pages": "12–13"},
+    {"title": "Sel, şahin ve arbalet", "description": "Hücum taşları yuvarlayan sele, karar avını vuran şahine, enerji gerilmiş arbalete, karar tetiğe benzetilir.", "purpose": "Biriktirilmiş gücün doğru anda ve tek hamlede serbest bırakılmasını imgelemek.", "pages": "13"},
+    {"title": "Yokuş aşağı yuvarlanan taş", "description": "Düz zeminde duran taş eğimde yuvarlanır; yuvarlak taş dağdan aşağı müthiş bir ivme kazanır.", "purpose": "Askerlerin gücünün, onları yerleştirdiğin konumdan doğduğunu göstermek.", "pages": "14"}
+  ],
+  "key_messages": [
+    "Büyüklük, iyi örgütlenme ve iletişimle yönetilebilir.",
+    "Zaferi beklenmedik (dolaylı) hamleler getirir.",
+    "Sınırlı araçlarla sınırsız yaratıcılık mümkündür.",
+    "Gücü biriktir, doğru anda tek hamlede serbest bırak.",
+    "İnsanlardan fazlasını isteme; onları güç kazanacakları konuma yerleştir."
+  ],
+  "concepts": [
+    {"term": "Enerji", "original_term": "energy", "definition": "Kuvvetlerin örgütlenmesi ve konumundan doğan, doğru anda serbest bırakılan toplu güç ve ivme.", "pages": "12–14"},
+    {"term": "Doğrudan ve dolaylı yöntem", "original_term": "direct and indirect", "definition": "Açık, beklenen saldırı ile beklenmedik, şaşırtıcı hamle; birbirine dönüşerek sonsuz birleşim oluştururlar.", "pages": "12–13"},
+    {"term": "İşaret ve sinyaller", "original_term": "signs and signals", "definition": "Büyük bir ordunun tek bir birim gibi hareket etmesini sağlayan iletişim sistemi.", "pages": "12"},
+    {"term": "Karar", "original_term": "decision", "definition": "Biriken enerjinin serbest bırakıldığı, tetiğe benzetilen an.", "pages": "13"},
+    {"term": "Birleşik enerji", "original_term": "combined energy", "definition": "Bireylerin tek tek çabası yerine bütün kuvvetin konumundan doğan ortak güç.", "pages": "14"}
+  ],
+  "people": [
+    {"name": "Akıllı savaşçı (clever combatant)", "role": "Bireylerden fazlasını istemeyen, doğru insanları seçip birleşik enerjiyi kullanan lider.", "pages": "14"}
+  ],
+  "events": [],
+  "simple_explanations": [
+    {"idea": "Doğrudan ve dolaylı yöntemin birleşimi", "everyday_example": "Bir futbol takımında doğrudan hücum savunmayı meşgul ederken asıl gol, beklenmedik bir kanat koşusundan gelir. Rakip doğrudan hücumu bekledikçe dolaylı hamle etkili olur; bir sonraki maçta roller değişebilir."},
+    {"idea": "Güç konumdan doğar", "everyday_example": "Aynı yetenekteki iki çalışandan biri doğru araçlara, net hedeflere ve destekleyici bir ekibe sahipse çok daha fazla iş çıkarır. Sun Tzu'nun yuvarlanan taşı gibi, onu bireysel olarak zorlamak yerine doğru “eğime” koymak sonucu belirler."}
+  ],
+  "easily_missed": [
+    {"detail": "“Taklit edilen düzensizlik kusursuz disiplini gerektirir” cümlesi, aldatmanın ancak sağlam bir iç düzene dayanırsa mümkün olduğunu söyler.", "pages": "13"},
+    {"detail": "Düşmanı yemle hareket ettirme fikri birinci bölümdeki aldatma ilkesinin uygulamalı bir devamıdır.", "pages": "13"},
+    {"detail": "Taşın köşeli ya da yuvarlak olması da belirleyicidir: ortam kadar örgütün “biçimi” de ivmeyi etkiler.", "pages": "14"}
+  ],
+  "short_quotes": [
+    {"text": "Energy may be likened to the bending of a crossbow", "translation": "Enerji, bir arbaletin gerilmesine benzetilebilir", "pages": "13"}
+  ],
+  "connections_previous": "Bir önceki bölüm, birikmiş suların uçuruma boşalması imgesiyle doğru konumun gücünü göstermişti. Bu bölüm o gücün nasıl üretildiğini, zamanlandığını ve serbest bırakıldığını ayrıntılandırır.",
+  "connections_next": "Bölüm “zayıf ve güçlü noktalar bilgisi”nden söz ederek bir sonraki bölümün konusunu haber verir: güçlüden kaçınıp zayıf noktaya yüklenmek.",
+  "analyst_comment": "Bölüm, kitabın en yaratıcı imgelerini içerir ve stratejiyi mekanik bir hesap olmaktan çıkarıp bir birleşim sanatına dönüştürür. Doğrudan-dolaylı ayrımı ve “sınırlı öğe, sınırsız birleşim” fikri iş, spor ve sanat gibi pek çok alana uyarlanabilir. Bununla birlikte metin, dolaylı hamlenin nasıl tasarlanacağına dair somut bir yöntem vermez; ilkeleri benzetmelerle aktarır ve uygulamayı okurun muhakemesine bırakır.",
+  "coverage_note": ""
+}

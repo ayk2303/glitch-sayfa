@@ -1,0 +1,37 @@
+[20:03:12] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:03:12] PDF açıldı: 49 sayfa
+[20:03:12] 2 sayfada metin katmanı yok/bozuk -> OCR (eng+tur)
+[20:03:14] Metin çıkarma bitti: 48 okunabilir, 2 OCR, 1 boş, 0 okunamayan sayfa; dil=en; sayfa numarası kaynağı=detected
+[20:03:14] Bölüm yapısı (heuristic, güven: medium): 13 bölüm, 13 analiz birimi
+[20:04:04] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:04:04] Kitap: Sun Tzu on the Art of War — Sun Tzu | 13 birim analiz edilecek
+[20:18:04] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:18:04] Kitap: Sun Tzu on the Art of War — Sun Tzu | 13 birim analiz edilecek
+[20:25:42] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:25:42] Kitap: Sun Tzu on the Art of War — Sun Tzu | 13 birim analiz edilecek
+[20:25:46] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (99 sayfa)
+[20:25:46] Doğrulama sorunu: Yerleşik (Türkçe desteklemeyen) font kullanılmış: ['Helvetica', 'Times-Roman']
+[20:25:46] Doğrulama sorunu: Gömülü olmayan font: ['Helvetica', 'Times-Roman']
+[20:26:15] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:26:17] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (99 sayfa)
+[20:26:18] Doğrulama sorunu: Yerleşik (Türkçe desteklemeyen) font kullanılmış: ['Times-Roman', 'Helvetica']
+[20:26:18] Doğrulama sorunu: Gömülü olmayan font: ['Times-Roman', 'Helvetica']
+[20:26:53] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:26:55] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (99 sayfa)
+[20:26:56] Doğrulama: tüm kontroller geçti
+[20:27:43] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:27:45] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (92 sayfa)
+[20:27:45] Doğrulama: tüm kontroller geçti
+[20:28:14] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:28:16] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (89 sayfa)
+[20:28:17] Doğrulama: tüm kontroller geçti
+[20:29:00] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:29:02] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (89 sayfa)
+[20:29:02] Doğrulama: tüm kontroller geçti
+[20:33:39] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:33:39] Kitap: Sun Tzu on the Art of War — Sun Tzu | 13 birim analiz edilecek
+[20:33:41] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (89 sayfa)
+[20:33:41] Doğrulama: tüm kontroller geçti
+[20:33:57] İş klasörü: ornek/Sun_Tzu_The_Art_of_War
+[20:33:58] PDF üretildi: ornek/Sun_Tzu_The_Art_of_War/Book_Reading_Companion_TR.pdf (89 sayfa)
+[20:33:59] Doğrulama: tüm kontroller geçti

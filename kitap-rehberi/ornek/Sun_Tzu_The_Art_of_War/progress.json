@@ -1,0 +1,87 @@
+{
+  "created": "2026-11-22T20:03:12",
+  "stages": {
+    "extraction": {
+      "status": "done",
+      "time": "2026-11-22T20:03:14"
+    },
+    "profile": {
+      "status": "done",
+      "time": "2026-11-22T20:04:04"
+    },
+    "bolum_u02": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u03": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u04": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u05": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u06": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u07": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u08": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u09": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u10": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u11": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u12": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u13": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "bolum_u14": {
+      "status": "done",
+      "time": "2026-11-22T20:18:04"
+    },
+    "core": {
+      "status": "done",
+      "time": "2026-11-22T20:25:42"
+    },
+    "analysis": {
+      "status": "done",
+      "time": "2026-11-22T20:25:42"
+    },
+    "final": {
+      "status": "done",
+      "time": "2026-11-22T20:25:42"
+    },
+    "quiz": {
+      "status": "done",
+      "time": "2026-11-22T20:25:42"
+    }
+  },
+  "current": "dogrulama",
+  "fraction": 1.0,
+  "message": "Rehber hazır: Book_Reading_Companion_TR.pdf (89 sayfa)",
+  "status": "done",
+  "updated": "2026-11-22T20:33:58",
+  "finished": "2026-11-22T20:33:59"
+}

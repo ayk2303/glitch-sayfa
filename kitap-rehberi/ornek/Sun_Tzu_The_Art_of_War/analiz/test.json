@@ -1,0 +1,290 @@
+{
+  "multiple_choice": [
+    {
+      "question": "Sun Tzu'ya göre savaşta hesaba katılması gereken beş sabit etkenden biri aşağıdakilerden hangisi DEĞİLDİR?",
+      "options": [
+        "Ahlak yasası",
+        "Gök",
+        "Ekonomik ittifaklar",
+        "Yöntem ve disiplin"
+      ],
+      "answer": "C",
+      "explanation": "Beş etken ahlak yasası, gök, yer, komutan ve yöntem-disiplindir (s. 1). Ekonomik ittifaklar bu listede yer almaz; ittifaklar başka bölümlerde ayrı bir konu olarak geçer.",
+      "pages": "1"
+    },
+    {
+      "question": "Yazarın “bütün savaşlar … dayanır” cümlesini tamamlayan kavram hangisidir?",
+      "options": [
+        "Aldatmaya",
+        "Cesarete",
+        "Sayısal üstünlüğe",
+        "Hükümdarın iradesine"
+      ],
+      "answer": "A",
+      "explanation": "Birinci bölümde “All warfare is based on deception” denir (s. 2). Diğer seçenekler kitapta önemli olsa da bu ilkenin konusu değildir; özellikle sayısal üstünlük tek başına belirleyici sayılmaz (s. 17).",
+      "pages": "2"
+    },
+    {
+      "question": "İkinci bölüme göre bilge general erzak sorununu nasıl çözer?",
+      "options": [
+        "İkinci kez asker toplar",
+        "Erzağı düşmandan sağlar",
+        "Kuşatmayı uzatır",
+        "Halktan ek vergi toplar"
+      ],
+      "answer": "B",
+      "explanation": "Bilge general düşmandan erzak sağlar; düşmanın bir araba erzakı kendi yirmi arabasına bedeldir (s. 5). İkinci asker toplamak ve uzun kuşatma açıkça eleştirilir; ek vergiler ise halkı yoksullaştıran bir sonuç olarak anılır.",
+      "pages": "5"
+    },
+    {
+      "question": "Üçüncü bölümdeki stratejik sıralamada “en kötü politika” hangisidir?",
+      "options": [
+        "Düşmanın planlarını bozmak",
+        "Düşman güçlerinin birleşmesini önlemek",
+        "Sahada düşman ordusuna saldırmak",
+        "Surlarla çevrili kentleri kuşatmak"
+      ],
+      "answer": "D",
+      "explanation": "En iyisi planları bozmak, sonra birleşmeyi önlemek, sonra sahada savaşmaktır; surlu kentleri kuşatmak en kötü politikadır (s. 7).",
+      "pages": "7"
+    },
+    {
+      "question": "Kuvvet oranı kuralına göre kuvvetiniz düşmanın beş katıysa ne yapmalısınız?",
+      "options": [
+        "Saldırmalısınız",
+        "Kuşatmalısınız",
+        "Ordunuzu ikiye bölmelisiniz",
+        "Düşmandan kaçınmalısınız"
+      ],
+      "answer": "A",
+      "explanation": "On kat: kuşat; beş kat: saldır; iki kat: böl; denk: savaşı kabul et; biraz az: kaçın (s. 8).",
+      "pages": "8"
+    },
+    {
+      "question": "Yazarın “orduyu kösteklemek” (hobbling the army) dediği durum nedir?",
+      "options": [
+        "Askerlerin erzaksız bırakılması",
+        "Generalin subayları rastgele ataması",
+        "Hükümdarın, ordunun uyamayacağını bilmeden ilerle ya da geri çekil emri vermesi",
+        "Düşmanın ikmal yollarını kesmesi"
+      ],
+      "answer": "C",
+      "explanation": "Hükümdarın orduya zarar verdiği üç yoldan ilki, uygulanamaz ilerleme/geri çekilme emirleridir ve buna orduyu kösteklemek denir (s. 8). Subayların ayrım gözetmeden atanması ise üçüncü yoldur.",
+      "pages": "8"
+    },
+    {
+      "question": "Dördüncü bölüme göre kişinin kendi elinde olan şey hangisidir?",
+      "options": [
+        "Yenilgiye karşı kendini güvenceye almak",
+        "Düşmanı yenme fırsatı",
+        "Düşmanın hata yapması",
+        "Hükümdarın desteği"
+      ],
+      "answer": "A",
+      "explanation": "Yenilgiye karşı güvence kişinin kendi elindedir; düşmanı yenme fırsatını ise düşmanın kendisi verir (s. 10).",
+      "pages": "10"
+    },
+    {
+      "question": "Beşinci bölümde enerji ve karar hangi benzetmeyle anlatılır?",
+      "options": [
+        "Akan su ve kaya",
+        "Yanan ateş ve rüzgâr",
+        "Gerilen arbalet ve tetiğin bırakılması",
+        "Dağ ve orman"
+      ],
+      "answer": "C",
+      "explanation": "Enerji gerilen bir arbalete, karar ise tetiğin bırakılmasına benzetilir (s. 13). Su benzetmesi altıncı bölümde, rüzgâr-orman-ateş-dağ imgeleri yedinci bölümde geçer.",
+      "pages": "13"
+    },
+    {
+      "question": "Altıncı bölüme göre “sayısal zayıflık” nereden doğar?",
+      "options": [
+        "Asker sayısının az olmasından",
+        "Olası saldırılara karşı her yerde hazırlık yapmak zorunda kalmaktan",
+        "Kötü erzaktan",
+        "Generalin cesaretsizliğinden"
+      ],
+      "answer": "B",
+      "explanation": "Sayısal zayıflık olası saldırılara karşı hazırlanmak zorunda kalmaktan, sayısal güç ise rakibi bu hazırlıkları yapmaya zorlamaktan doğar (s. 16).",
+      "pages": "16"
+    },
+    {
+      "question": "Yedinci bölümde bir orduyu kuşatırken ne yapılması önerilir?",
+      "options": [
+        "Bütün çıkışları kapatmak",
+        "Hemen saldırmak",
+        "Bir çıkış yolu bırakmak",
+        "Elçi göndermek"
+      ],
+      "answer": "C",
+      "explanation": "“Bir orduyu kuşattığında bir çıkış bırak; çaresiz düşmanı fazla sıkıştırma” öğüdü verilir (s. 22).",
+      "pages": "22"
+    },
+    {
+      "question": "Aşağıdakilerden hangisi generalin beş tehlikeli kusurundan biri DEĞİLDİR?",
+      "options": [
+        "Pervasızlık",
+        "Aceleci öfke",
+        "Adamları için aşırı kaygı",
+        "Fazla hesap yapmak"
+      ],
+      "answer": "D",
+      "explanation": "Beş kusur: pervasızlık, korkaklık, aceleci öfke, aşırı onur hassasiyeti ve adamları için aşırı kaygıdır (s. 24). Hesap yapmak ise kitapta övülür; çok hesap zafere götürür (s. 3).",
+      "pages": "24"
+    },
+    {
+      "question": "Dokuzuncu bölüme göre havalanan kuşlar neye işarettir?",
+      "options": [
+        "Bir pusuya",
+        "Düşmanın kamp kurduğuna",
+        "Ordunun susuz olduğuna",
+        "Düşmanın geri çekildiğine"
+      ],
+      "answer": "A",
+      "explanation": "Kuşların havalanması pusunun işaretidir; ürken hayvanlar ani saldırıya işaret eder (s. 27). Kuşların toplandığı yer ise boştur.",
+      "pages": "27"
+    },
+    {
+      "question": "Onuncu bölümde “krallığın mücevheri” olarak tanımlanan general hangisidir?",
+      "options": [
+        "Hiç geri çekilmeyen general",
+        "Ün peşinde koşmadan ilerleyen, utançtan korkmadan geri çekilen general",
+        "Hükümdarın her emrine uyan general",
+        "En çok savaş kazanan general"
+      ],
+      "answer": "B",
+      "explanation": "Ün için ilerlemeyen, utançtan korkmadan geri çekilen ve tek düşüncesi ülkesini korumak olan general krallığın mücevheridir (s. 32).",
+      "pages": "32"
+    },
+    {
+      "question": "On birinci bölümde aynı teknede fırtınaya yakalanan Wu ve Yueh halkları örneği neyi göstermek için verilir?",
+      "options": [
+        "Denizde savaşın tehlikelerini",
+        "Ortak tehlikenin düşmanları bile dayanışmaya ittiğini",
+        "İttifakların her zaman güvenilmez olduğunu",
+        "Su ile saldırının ateşten üstün olduğunu"
+      ],
+      "answer": "B",
+      "explanation": "Örnek, ordunun shuai-jan yılanı gibi tek vücut olabileceğini; ortak tehlikede düşmanların bile sol el ile sağ el gibi yardımlaştığını göstermek için verilir (s. 37).",
+      "pages": "36–37"
+    },
+    {
+      "question": "On üçüncü bölüme göre düşman hakkında önceden bilgi nereden elde edilir?",
+      "options": [
+        "Ruhlardan ve kehanetlerden",
+        "Geçmiş deneyimden tümevarımla",
+        "Soyut hesaplamalardan",
+        "Başka insanlardan (casuslardan)"
+      ],
+      "answer": "D",
+      "explanation": "Önceden bilgi ruhlardan elde edilemez, deneyimden tümevarımla ya da hesapla tümdengelimle çıkarılamaz; ancak başka insanlardan elde edilir (s. 43).",
+      "pages": "43"
+    }
+  ],
+  "open_ended": [
+    {
+      "question": "Beş sabit etkeni ve her birinin ne anlama geldiğini açıklayınız.",
+      "model_answer": "Ahlak yasası halkın hükümdarla uyum içinde olması ve tehlikeye rağmen onu izlemesidir; gök gece-gündüz, sıcak-soğuk, mevsimler ve zamanlamadır; yer mesafeler, tehlike-güvenlik, açık arazi ve dar geçitler gibi coğrafi koşullardır; komutan bilgelik, içtenlik, iyilikseverlik, cesaret ve katılık erdemleridir; yöntem ve disiplin ordunun bölümlere ayrılması, rütbe düzeni, ikmal yollarının bakımı ve harcamaların denetimidir. Bu beşini bilen general kazanır (s. 1).",
+      "pages": "1"
+    },
+    {
+      "question": "Sun Tzu neden uzun savaşlara karşıdır? İkinci bölümdeki gerekçeleri yazınız.",
+      "model_answer": "Yüz bin kişilik bir ordunun günde bin ons gümüşe mal olması; zafer gecikince silahların körelmesi, moralin düşmesi, kuşatmaların gücü tüketmesi; devletin kaynaklarının yetmemesi ve bu zayıflıktan başka beylerin yararlanması; halkın fiyat artışları ve vergilerle yoksullaşması (gelirin onda üçü, devlet gelirinin onda dördü). Yazar uzun savaştan yarar gören hiçbir ülke olmadığını ve amacın uzun sefer değil zafer olduğunu söyler (s. 4–6).",
+      "pages": "4–6"
+    },
+    {
+      "question": "Hükümdarın orduya zarar verdiği üç yolu açıklayınız.",
+      "model_answer": "Birincisi, ordunun uyamayacağını bilmeden ilerleme ya da geri çekilme emri vermektir; buna orduyu kösteklemek denir. İkincisi, orduyu bir krallığı yönetir gibi yönetmeye kalkıp askerlerin zihnini huzursuz etmektir. Üçüncüsü, koşullara uyum ilkesini bilmeden subayları ayrım gözetmeden görevlendirip askerin güvenini sarsmaktır. Sonuçta huzursuz ve güvensiz orduya feodal prenslerden bela gelir ve zafer elden gider (s. 8).",
+      "pages": "8"
+    },
+    {
+      "question": "“Doğrudan” ve “dolaylı” yöntemler arasındaki ilişkiyi yazarın örnekleriyle anlatınız.",
+      "model_answer": "Doğrudan yöntem çatışmaya girmek için, dolaylı yöntem zaferi güvenceye almak için kullanılır. Yalnızca iki saldırı yöntemi olmasına rağmen birleşimleri sonsuzdur; tıpkı beş notanın sayısız ezgi, beş rengin sayısız ton, beş tadın sayısız lezzet üretmesi gibi. İkisi bir çember üzerinde dönüyormuş gibi birbirine dönüşür ve olasılıkları tükenmez (s. 12–13).",
+      "pages": "12–13"
+    },
+    {
+      "question": "Altıncı bölümdeki su benzetmesi hangi stratejik ilkeleri anlatır?",
+      "model_answer": "Su yüksekten kaçıp aşağı akar; savaşta da güçlüden kaçınıp zayıfa vurmak gerekir. Su yatağını zemine göre şekillendirir; asker de zaferini karşısındaki düşmana göre biçimlendirir. Suyun sabit bir şekli olmadığı gibi savaşta da sabit koşul yoktur; taktiklerini rakibe göre değiştirerek kazanan kişi göklerden gelmiş bir komutan sayılır (s. 18).",
+      "pages": "18"
+    },
+    {
+      "question": "Zorlu yürüyüş örneği üzerinden yedinci bölümdeki manevra uyarısını açıklayınız.",
+      "model_answer": "Bir avantajı kapmak için askerlere gece gündüz durmadan iki kat mesafe yürütülürse yüz li'de üç tümenin komutanı düşmana esir düşer ve ordunun ancak onda biri hedefe ulaşır; elli li'de birinci tümenin komutanı kaybedilir ve yarısı ulaşır; otuz li'de üçte ikisi varır. Ağırlık katarı, erzak ve ikmal üssü olmayan ordu kaybolmuştur. Mesaj: hız değerlidir ama bütünlük ve ikmal feda edilirse büyük kayıplar doğar (s. 19–20).",
+      "pages": "19–20"
+    },
+    {
+      "question": "Dokuzuncu bölümde düşmanın davranışlarından çıkarılan beş işareti ve anlamlarını yazınız.",
+      "model_answer": "Örnekler: alçakgönüllü sözler ve artan hazırlık ilerlemeye, sert sözler geri çekilmeye işaret eder; yeminsiz barış teklifi bir komplodur; mızraklarına dayanan askerler açtır; su almaya gidenler önce kendileri içiyorsa ordu susuzdur; kamptaki kargaşa generalin otoritesinin zayıflığını, yer değiştiren sancaklar isyanı gösterir; çok sık ödül kaynakların tükendiğine, çok fazla ceza büyük sıkıntıya işarettir (s. 27–28).",
+      "pages": "27–28"
+    },
+    {
+      "question": "Onuncu bölümdeki altı felaketi ve nedenlerini açıklayınız.",
+      "model_answer": "Kaçış: on kat büyük bir kuvvete karşı saldırmak. İtaatsizlik: askerler güçlü, subaylar zayıf. Çöküş: subaylar güçlü, askerler zayıf. Yıkım: öfkeli ve itaatsiz üst subayların başkomutan karar vermeden kendi başlarına savaşa girmesi. Düzensizlik: generalin zayıf ve otoritesiz olması, emirlerin belirsizliği, görev dağılımının olmaması. Bozgun: düşmanın gücünü tahmin edememek, zayıf birliği güçlüye karşı atmak, ön safa seçkin asker koymamak. Bunlar doğadan değil generalin hatalarından doğar (s. 31–32).",
+      "pages": "31–32"
+    },
+    {
+      "question": "Ateşle saldırı bölümü neden öfkeye dair bir uyarıyla biter?",
+      "model_answer": "Bölüm ateşle saldırının teknik koşullarını anlattıktan sonra, savaşın ancak bir avantaj varsa başlatılması gerektiğini vurgular: hükümdar öfkesini, general kırgınlığını tatmin etmek için savaşmamalıdır. Çünkü öfke sevince, kızgınlık hoşnutluğa dönüşebilir; ama yıkılan bir krallık bir daha var olamaz, ölüler geri getirilemez. En yıkıcı aracın anlatıldığı bölümde bu uyarı, yıkımın geri dönülmezliğini öne çıkarır (s. 42).",
+      "pages": "41–42"
+    },
+    {
+      "question": "Beş casus türünü ve dönme casusun neden en önemlisi olduğunu açıklayınız.",
+      "model_answer": "Yerel casus bölge halkından, iç casus düşmanın memurlarından yararlanmaktır; dönme casus düşmanın casusunu kendi tarafına kazanmak; gözden çıkarılmış casus aldatıcı bilgiyi düşmana taşıyan; hayatta kalan casus ise düşman kampından haber getirendir. Yerel ve iç casusların edinilmesi, gözden çıkarılmış casusun yanlış haber taşıması ve hayatta kalan casusun kullanılması dönme casusun verdiği bilgiye dayandığı için dönme casus en önemlisidir ve ona son derece cömert davranılmalıdır (s. 43–45).",
+      "pages": "43–45"
+    }
+  ],
+  "critical_thinking": [
+    {
+      "question": "Sun Tzu'nun “bütün savaşlar aldatmaya dayanır” ilkesi iş hayatına ya da kişisel ilişkilere ne ölçüde taşınabilir? Sınırları nelerdir?",
+      "guidance": "İyi bir cevap; görünüş yönetimi, bilgi paylaşımının zamanlaması ve stratejik gizlilik gibi meşru uyarlamaları, yalan ve manipülasyon gibi etik dışı biçimlerden ayırmalıdır. Kitabın bağlamının savaş olduğunu (s. 1–2) ve uzun vadeli güven ilişkilerinde aldatmanın maliyetini tartışmalıdır. Taklit edilen düzensizliğin gerçek disiplin gerektirdiği tespitine (s. 13) değinmek artı değer katar.",
+      "pages": "2, 13"
+    },
+    {
+      "question": "Yazar hem askerlerin iyiliğinin gözetilmesini hem de onların bilgisiz bırakılıp çaresizliğe sürüklenmesini önerir. Bu bir çelişki midir? Gerekçelendiriniz.",
+      "guidance": "Cevap, iki öğüdün de metinde yer aldığını göstermeli (s. 32, 36–37); yazarın bunları ordunun bütünlüğü ve zafer için araç olarak gördüğünü açıklamalıdır. Ardından modern etik açısından bilgilendirilmiş rıza ve güven kavramlarıyla değerlendirme yapılmalı; çelişki mi yoksa farklı durumlara yönelik tamamlayıcı öğütler mi olduğu tartışılmalıdır.",
+      "pages": "32, 36–37"
+    },
+    {
+      "question": "Generalin, zafer kesinse hükümdar yasaklasa bile savaşması gerektiği fikri (s. 32) bugün kurumlarda yetki devri açısından nasıl değerlendirilebilir?",
+      "guidance": "İyi bir cevap; sahadaki bilginin değerini (orduyu kösteklemek, s. 8) ve yetkin yöneticiye özerklik tanımanın faydalarını kabul etmeli; ama “zafer kesin” yargısının kim tarafından verileceği, hesap verebilirlik ve kötüye kullanım riskleri gibi sınırları da tartışmalıdır. Kitaptaki “ülkenin çıkarı” ölçütünün (s. 32) bugünkü karşılığı sorgulanmalıdır.",
+      "pages": "8, 23, 32"
+    },
+    {
+      "question": "Kitap başarıyı büyük ölçüde hesap ve bilgiye bağlar. Şansın, belirsizliğin ve rakibin de aynı ilkeleri bilmesinin rolü sizce yeterince ele alınmış mıdır?",
+      "guidance": "Cevap, beş etken ve ölçüm-hesap zincirinin (s. 1–2, 11) gücünü kabul etmeli; ama metnin, zafer fırsatının düşmana bağlı olduğunu (s. 10) ve sabit koşul olmadığını (s. 18) da söylediğini göstermelidir. İki tarafın da aynı ilkeleri uyguladığı durumda ne olacağının tartışılmadığı, belirsizlik altında karar verme açısından bir eksiklik olarak değerlendirilebilir.",
+      "pages": "1–2, 10–11, 18"
+    },
+    {
+      "question": "“Savaşmadan kazanmak” ideali ile kitabın büyük bölümünün savaşın nasıl yürütüleceğine ayrılmış olması arasında nasıl bir ilişki kurarsınız?",
+      "guidance": "İyi bir cevap; savaşmadan kazanmanın en üst hedef olduğunu (s. 7) ama bunun her zaman mümkün olmadığını; bu nedenle kitabın, savaş kaçınılmaz olduğunda maliyeti en aza indiren bir yürütme bilgisi sunduğunu açıklamalıdır. Savaşma becerisinin caydırıcılık yoluyla savaşmadan kazanmayı da mümkün kıldığı fikri tartışılabilir (yorum).",
+      "pages": "4–7"
+    }
+  ],
+  "deep_understanding": [
+    {
+      "question": "Sun Tzu'ya göre en iyi generalin zaferleri neden ona “ne bilgelik ünü ne de cesaret övgüsü” getirir? Bu, yazarın başarı anlayışı hakkında ne söyler?",
+      "model_answer": "Çünkü usta general kolay kazanır: hata yapmayarak, zaten yenilmiş bir düşmanı yener; büyük ve gösterişli çatışmalara gerek kalmaz (s. 11). Bu, yazarın başarıyı görünürlük ve alkışla değil, sonucu en az maliyetle ve önceden güvenceye almakla ölçtüğünü gösterir. Gerçek ustalık çoğu zaman fark edilmeyen hazırlıktadır; sonbahar kılını kaldırmanın güç göstergesi olmaması örneği de bunu destekler (s. 10).",
+      "pages": "10–11"
+    },
+    {
+      "question": "Kitap savaşın maliyetiyle başlar ve casusluk bölümünde yine maliyet hesabına döner. Bu döngüsel yapının kitabın ana mesajı açısından anlamı nedir?",
+      "model_answer": "İkinci bölümde günlük bin ons gümüşlük maliyet savaşın neden kısa tutulması gerektiğini gösterir (s. 4); son bölümde aynı maliyet, yüz onsluk bilgi harcamasını esirgemenin ne kadar akılsızca olduğunu göstermek için tekrar edilir (s. 43). Döngü, kitabın ana mesajını pekiştirir: savaş pahalı ve yıkıcıdır; bu yüzden zafer, en ucuz ve en etkili kaynak olan bilgi ve hesapla önceden hazırlanmalıdır.",
+      "pages": "4, 43"
+    },
+    {
+      "question": "Ateşle saldırı bölümünün son paragrafları kitabın savaşa bakışı hakkında ne öğretir?",
+      "model_answer": "Bu paragraflar, Sun Tzu'nun savaşı bir amaç değil, ancak zorunlu olduğunda ve açık bir avantaj varsa başvurulacak bir araç olarak gördüğünü gösterir. Öfkeyle ya da kırgınlıkla savaş başlatmayı yasaklar ve yıkımın geri dönülmezliğini vurgular (s. 42). Bu, kitabın yalnızca bir kazanma tekniği değil, aynı zamanda temkin ve sorumluluk etiği olduğunu ortaya koyar.",
+      "pages": "42"
+    },
+    {
+      "question": "“Düşmanı ve kendini tanı” ilkesi üçüncü bölümde ve onuncu bölümde farklı biçimlerde geçer. Aradaki fark nedir ve neden önemlidir?",
+      "model_answer": "Üçüncü bölümde ilke iki unsurludur: düşmanı ve kendini tanıyan yüz savaştan korkmaz (s. 9). Onuncu bölümde buna gök ve yer eklenir: kendini ve düşmanı tanırsan zaferin şüphe götürmez, gök ve yeri de tanırsan zaferin eksiksiz olur (s. 33). Ayrıca onuncu bölüm eksik bilginin üç biçimini sayar (s. 32–33). Fark, bilginin yalnızca iki tarafla sınırlı olmadığını, ortam ve koşulların da başarının ayrılmaz parçası olduğunu gösterir.",
+      "pages": "9, 32–33"
+    },
+    {
+      "question": "Su benzetmesi ile beşinci bölümdeki yuvarlanan taş benzetmesini birlikte düşündüğünüzde, Sun Tzu'nun güç anlayışı hakkında ne söyleyebilirsiniz?",
+      "model_answer": "Her iki benzetmede de güç, nesnenin kendisinden çok içinde bulunduğu konumdan ve koşullara uyumundan doğar. Taş düz zeminde hareketsizdir, yokuşta karşı konulmaz bir ivme kazanır (s. 14); su sabit bir şekle sahip değildir, zemine göre akar ve zayıf noktaya yönelir (s. 18). Bu, Sun Tzu'nun gücü kaba kuvvet ya da bireysel çaba olarak değil, konum, zamanlama ve uyumun ürünü olarak gördüğünü gösterir: lider insanları zorlamak yerine onları doğru eğime yerleştirir.",
+      "pages": "14, 18"
+    }
+  ]
+}

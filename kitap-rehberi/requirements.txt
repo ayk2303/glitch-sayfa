@@ -1,0 +1,11 @@
+# Kitap Okuma Rehberi — Python 3.10+
+pymupdf>=1.24        # PDF metin çıkarma ve sayfa görüntüleme (OCR için)
+pdfplumber>=0.11     # yedek metin çıkarıcı
+pypdf>=4.0           # PDF doğrulama
+reportlab>=4.0       # rehber PDF'inin tasarımı
+anthropic>=2.0       # Claude API (analiz motoru)
+pydantic>=2.5        # analiz şemaları ve doğrulama
+flask>=3.0           # yerel web arayüzü
+pillow>=10.0         # test kitabı üretimi / önizlemeler
+pytest>=8.0          # testler (isteğe bağlı)
+# Sistem paketi (taranmış sayfalar için): tesseract-ocr + tur ve eng dil paketleri

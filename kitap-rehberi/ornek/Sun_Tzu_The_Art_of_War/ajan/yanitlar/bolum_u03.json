@@ -1,0 +1,62 @@
+{
+  "title_tr": "Savaşı Yürütmek",
+  "main_topic": "Bölüm, savaşın ekonomik ve toplumsal maliyetini konu alır. Büyük bir ordunun günlük gideri, uzun seferlerin silahları köreltip devleti yoksullaştırması ve bu yükün halka nasıl yansıdığı anlatılır; çözüm olarak kısa sürede sonuç almak, ikmali düşmandan sağlamak ve ele geçirilen gücü kendi gücüne katmak önerilir.",
+  "purpose": "Yazar, savaşın bir hesap kalemi olduğunu ve zamanın en pahalı kaynak olduğunu göstermek ister. Uzayan her seferin hem orduyu hem halkı tükettiğini, bu yüzden hedefin uzun bir sefer değil hızlı bir zafer olması gerektiğini vurgular.",
+  "summary_paragraphs": [
+    "Sun Tzu ikinci bölüme somut bir maliyet tablosuyla başlar. Bin hafif savaş arabası, bin ağır araba, yüz bin zırhlı asker ve bin li uzağa yetecek erzakla sefere çıkan bir ordunun gideri; cephede ve memlekette yapılan harcamalar, misafir ağırlama, tutkal ve boya gibi küçük kalemler, araba ve zırh masrafları eklendiğinde günde bin ons gümüşü bulur. Yüz bin kişilik bir ordu kurmanın bedeli budur (s. 4).",
+    "Bu tablonun ardından yazar zamanın etkisine geçer. Çarpışma başladığında zafer gecikirse silahlar körelir, askerlerin hevesi söner; bir kenti kuşatmak gücü tüketir. Sefer uzarsa devletin kaynakları bu yüke dayanamaz. Silahlar körelmiş, heves sönmüş, güç tükenmiş ve hazine boşalmışken başka beyler bu zayıflıktan yararlanmak için ortaya çıkar; o noktada ne kadar bilge olursa olsun hiç kimse sonuçları önleyemez (s. 4). Yazar, savaşta aptalca acele örneklerinin duyulduğunu ama uzun gecikmelerle birlikte zekâ görülmediğini, uzun savaştan yarar görmüş bir ülke örneği olmadığını söyler. Savaşın kötülüklerini iyi bilen kişi, onu kârlı biçimde yürütmenin yolunu da iyi anlar (s. 4).",
+    "Bölümün orta kısmı lojistik ve halk üzerindeki yük üzerinedir. Usta asker ikinci kez asker toplamaz, erzak arabalarını ikiden fazla doldurmaz; savaş malzemesini yurttan getirir ama yiyeceği düşman topraklarından sağlar (s. 5). Hazinenin yoksulluğu orduyu uzak mesafeden gelen katkılarla beslemeye zorlar ve bu da halkı yoksullaştırır. Ordunun yakınlığı fiyatları yükseltir, yüksek fiyatlar halkın birikimini eritir, köylüler ağır vergilerle ezilir. Sonuçta halkın gelirinin onda üçü, devletin gelirinin onda dördü kırık arabalara, yorgun atlara, zırhlara, silahlara ve yük hayvanlarına gider (s. 5). Bu yüzden bilge general düşmandan erzak sağlamaya özen gösterir: düşmanın bir araba erzakı kendi yirmi arabasına bedeldir (s. 5).",
+    "Son kısımda Sun Tzu motivasyon ve ganimet konusuna değinir. Askerlerin düşmanı öldürmesi için öfkelendirilmesi, zaferden yarar sağlanması için de ödüllendirilmesi gerekir. Araba savaşında on ya da daha fazla araba ele geçirildiğinde ilkini alanlar ödüllendirilmeli, düşman bayrakları yerine kendi bayrakları konmalı ve ele geçirilen arabalar kendi arabalarıyla birlikte kullanılmalıdır. Esir alınan askerlere iyi davranılmalı ve yanında tutulmalıdır (s. 5–6). Yazar buna, yenilen düşmanı kullanarak kendi gücünü artırmak der (s. 6). Bölüm iki net hükümle biter: savaşta büyük amaç uzun seferler değil zaferdir; orduların lideri halkın kaderinin hakemidir, ülkenin barışta mı tehlikede mi olacağı ona bağlıdır (s. 6)."
+  ],
+  "key_points": [
+    {"point": "Savaşın maliyeti çok büyüktür ve her gün işler", "explanation": "Yüz bin kişilik bir ordunun tüm kalemleriyle günde bin ons gümüşe mal olduğu hesaplanır; savaş kararı bir bütçe kararıdır.", "pages": "4"},
+    {"point": "Uzayan savaş orduyu ve devleti tüketir", "explanation": "Gecikme silahları köreltir, morali bozar, kuşatmalar gücü tüketir; zayıflayan devlete başka güçler saldırır ve bu noktada bilgelik bile çare olmaz.", "pages": "4"},
+    {"point": "Uzun savaştan kazançlı çıkan ülke yoktur", "explanation": "Aceleden doğan hatalar olabilir ama uzun gecikmeyle birlikte akıllıca bir sonuç görülmemiştir; hız bir erdemdir.", "pages": "4"},
+    {"point": "Savaşın kötülüklerini bilen, onu kârlı yürütmeyi bilir", "explanation": "Maliyetleri ve zararları iyi anlayan lider, savaşı en az bedelle sonuçlandırmanın yolunu bulur.", "pages": "4"},
+    {"point": "İkmal düşmandan sağlanmalıdır", "explanation": "Uzak mesafeden taşınan erzak hem pahalıdır hem halkı yoksullaştırır; düşmanın bir araba erzakı kendi yirmi arabaya denktir.", "pages": "5"},
+    {"point": "Savaşın yükünü sonunda halk taşır", "explanation": "Fiyat artışları, vergiler ve kayıplar halkın gelirinin onda üçünü, devlet gelirinin onda dördünü eritir.", "pages": "5"},
+    {"point": "Ödül ve iyi muamele gücü artırır", "explanation": "İlk ganimeti alan ödüllendirilir, ele geçen araçlar kullanılır, esirlere iyi davranılır; yenilen düşman kendi gücüne katılır.", "pages": "5–6"},
+    {"point": "Amaç zaferdir, uzun sefer değil", "explanation": "Lider halkın kaderini belirlediği için savaşı mümkün olan en kısa sürede sonuca ulaştırmalıdır.", "pages": "6"}
+  ],
+  "examples": [
+    {"title": "Yüz bin kişilik ordunun günlük bütçesi", "description": "Bin hafif ve bin ağır araba, yüz bin zırhlı asker, bin li'lik erzak; misafir ağırlama, tutkal-boya, araba-zırh giderleriyle günde bin ons gümüş.", "purpose": "Savaşın soyut bir onur meselesi değil, ölçülebilir ve ağır bir maliyet olduğunu göstermek.", "pages": "4"},
+    {"title": "Halkın ve devletin gelir kaybı", "description": "Halkın gelirinin onda üçü, devletin gelirinin onda dördü kırık arabalar, yorgun atlar, zırhlar, silahlar ve yük hayvanlarına harcanır.", "purpose": "Uzun savaşın toplumsal bedelini rakamlarla somutlaştırmak.", "pages": "5"},
+    {"title": "Bir araba düşman erzakı = yirmi araba", "description": "Düşmandan sağlanan bir araba erzak ve bir picul yem, kendi depolarından getirilecek yirmi birime denktir.", "purpose": "Uzun ikmal hatlarının gizli maliyetini ve düşman kaynaklarını kullanmanın verimini göstermek.", "pages": "5"},
+    {"title": "Ele geçirilen arabalar ve esirler", "description": "On ya da daha fazla araba alındığında ilkini alanlar ödüllendirilir, arabalara kendi bayrakları takılır ve kendi arabalarıyla birlikte kullanılır; esirlere iyi davranılır.", "purpose": "Zaferin, yenilen tarafın gücünü kendi gücüne katarak büyütülebileceğini anlatmak.", "pages": "5–6"}
+  ],
+  "key_messages": [
+    "Savaş kararı, her gün ağır bir bedel ödenen bir bütçe kararıdır.",
+    "Zaman en pahalı kaynaktır; uzayan sefer kazananı bile tüketir.",
+    "Lojistik stratejinin parçasıdır: ikmali akıllıca sağla.",
+    "Savaşın en ağır yükü halkın omzundadır; lider bu sorumluluğu taşır.",
+    "Hedef hızlı ve kesin zaferdir."
+  ],
+  "concepts": [
+    {"term": "Uzun sefer", "original_term": "protracted campaign / prolonged warfare", "definition": "Kesin sonuç alınamadan uzayan ve kaynakları tüketen savaş; yazara göre hiçbir ülkeye yarar sağlamamıştır.", "pages": "4"},
+    {"term": "Düşmandan beslenmek", "original_term": "foraging on the enemy", "definition": "Erzak ve yemi düşman topraklarından ya da düşmanın stoklarından sağlama ilkesi.", "pages": "5"},
+    {"term": "Yenilen düşmanla güç artırmak", "original_term": "using the conquered foe to augment one's own strength", "definition": "Ele geçirilen araçları ve iyi davranılan esirleri kendi gücüne katma yaklaşımı.", "pages": "6"},
+    {"term": "Li", "original_term": "li", "definition": "Metinde mesafeleri ifade etmek için kullanılan eski Çin uzunluk birimi.", "pages": "4"}
+  ],
+  "people": [
+    {"name": "Bilge general", "role": "Düşmandan erzak sağlayan, ikinci asker toplamaya gerek bırakmayan ve savaşı kısa tutan ideal lider.", "pages": "5"},
+    {"name": "Halk / köylüler", "role": "Fiyat artışları, ağır vergiler ve gelir kayıplarıyla savaşın bedelini ödeyen kesim.", "pages": "5"},
+    {"name": "Diğer beyler (chieftains)", "role": "Uzun savaşla zayıflayan devletin durumundan yararlanmak için ortaya çıkan rakipler.", "pages": "4"}
+  ],
+  "events": [],
+  "simple_explanations": [
+    {"idea": "Uzayan savaş kazananı da tüketir", "everyday_example": "Aylarca süren bir hukuk davası düşünün: sonunda kazansanız bile avukatlık ücretleri, kaybedilen zaman ve stres kazancın büyük kısmını yiyebilir. Sun Tzu'nun uyarısı da budur: sonucu uzatmak kazancı eritir."},
+    {"idea": "Düşmandan beslenmek", "everyday_example": "Yeni bir şehre taşınan bir işletmenin bütün malzemesini eski şehirden taşımak yerine yerel tedarikçilerle çalışması, hem maliyeti hem de lojistik riski azaltır. Kitaptaki “bir arabaya yirmi araba” hesabı, uzak ikmalin gizli maliyetine dikkat çeker."}
+  ],
+  "easily_missed": [
+    {"detail": "Maliyet listesinde “misafir ağırlama” ve “tutkal ile boya” gibi küçük kalemler de sayılır; yazar, görünmeyen giderlerin toplamının büyük olduğunu vurgular.", "pages": "4"},
+    {"detail": "Esirlere iyi davranılması önerisi taranmış (OCR ile okunan) sayfaya taşar; bölümün insancıl yönü burada ortaya çıkar.", "pages": "5–6"},
+    {"detail": "Yazar askerlerin öfkelendirilmesini ve ödüllendirilmesini birlikte önerir: biri savaşmayı, diğeri zaferden yarar sağlamayı motive eder.", "pages": "5"}
+  ],
+  "short_quotes": [
+    {"text": "let your great object be victory, not lengthy campaigns.", "translation": "büyük amacın uzun seferler değil, zafer olsun.", "pages": "6"}
+  ],
+  "connections_previous": "İlk bölüm, savaşa girmeden önce yapılan hesapların zaferi belirlediğini söylemişti. Bu bölüm o hesabın en somut kısmını, yani savaşın parasal ve toplumsal maliyetini ayrıntılandırır.",
+  "connections_next": "Uzun savaşın ve kuşatmaların yıkıcılığını gösteren bu bölüm, bir sonraki bölümün ana fikrine zemin hazırlar: en iyisi hiç savaşmadan, düşmanı bütün hâlinde ele geçirmektir.",
+  "analyst_comment": "Bölüm, Sun Tzu'nun romantik bir savaşçı değil, maliyet bilinci yüksek bir yönetici gibi düşündüğünü gösterir. Rakamlar (günde bin ons gümüş, onda üç ve onda dört gelir kaybı, bire yirmi oranı) kesin muhasebe verilerinden çok etkili birer ölçek ifadesidir; ama mesajı güçlü biçimde taşır. Halkın yükünü öne çıkarması dikkat çekicidir. Öte yandan düşman topraklarından beslenme ilkesi, o toprakların halkının ödediği bedeli tartışmaz; metin meseleye yalnızca kendi devletinin çıkarı açısından bakar.",
+  "coverage_note": "Bölümün son sayfası (s. 6) taranmış görüntüydü ve OCR ile okundu; okunuş tutarlıdır."
+}

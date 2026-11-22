@@ -1,0 +1,63 @@
+{
+  "title_tr": "Hazırlık ve Plan Yapma",
+  "main_topic": "Bölüm, savaşın devlet için hayati önemini ortaya koyar ve bir savaşın sonucunu daha başlamadan öngörmeyi sağlayan değerlendirme çerçevesini kurar: beş temel etken ve bunlardan türeyen yedi karşılaştırma sorusu. Ardından savaşın özünün aldatma olduğunu söyleyerek bir dizi taktik ilke sıralar.",
+  "purpose": "Yazarın amacı, savaşa girmeden önce soğukkanlı ve sistemli bir hesap yapılmasını sağlamaktır. Zaferin sahada değil, plan aşamasında kazanıldığını; iyi bir liderin hem kendi durumunu hem rakibini ölçülebilir ölçütlerle karşılaştırması gerektiğini göstermek ister.",
+  "summary_paragraphs": [
+    "Sun Tzu kitabı çarpıcı bir tespitle açar: savaş sanatı devlet için hayati öneme sahiptir; bir ölüm-kalım meselesi, ya güvenliğe ya da yıkıma giden bir yoldur. Bu nedenle hiçbir koşulda ihmal edilemeyecek bir inceleme konusudur (s. 1). Bu giriş, kitabın geri kalanının tonunu belirler: savaş bir kahramanlık gösterisi değil, ciddiyetle düşünülmesi gereken bir devlet işidir.",
+    "Yazara göre savaş, her değerlendirmede hesaba katılması gereken beş sabit etkene (five constant factors) bağlıdır: ahlak yasası (Moral Law), gök (Heaven), yer (Earth), komutan (Commander) ve yöntem ile disiplin (Method and discipline) (s. 1). Ahlak yasası, halkın hükümdarıyla tam bir uyum içinde olması ve tehlikeden yılmadan, canı pahasına onu izlemesidir. Gök; gece ile gündüzü, soğuk ile sıcağı, mevsimleri ve zamanlamayı kapsar. Yer; uzaklıkları, tehlike ile güvenliği, açık arazi ile dar geçitleri, kısacası yaşam ve ölüm ihtimallerini belirleyen coğrafyayı ifade eder. Komutan bilgelik, içtenlik, iyilikseverlik, cesaret ve katılık erdemlerini temsil eder. Yöntem ve disiplin ise ordunun birimlere ayrılmasını, rütbe kademelerini, ikmal yollarının bakımını ve askerî harcamaların denetimini anlatır. Bu beş başlığı bilen general kazanır, bilmeyen kaybeder (s. 1).",
+    "Beş etken, iki taraf arasında yapılacak bir karşılaştırmanın temeline yerleştirilir. Yazar yedi soru sorar: hangi hükümdar ahlak yasasına daha sadıktır; hangi general daha yeteneklidir; gök ve yerin avantajları kimdedir; disiplin hangi tarafta daha sıkı uygulanır; hangi ordu daha güçlüdür; subaylar ve askerler hangi tarafta daha iyi eğitilmiştir; ödül ve cezada hangi ordu daha tutarlıdır (s. 2). Sun Tzu bu yedi değerlendirmeyle zaferi ya da yenilgiyi önceden kestirebileceğini söyler ve öğüdünü dinleyen generalin görevde tutulmasını, dinlemeyenin ise azledilmesini önerir (s. 2).",
+    "Bölümün ikinci yarısında vurgu hesaptan esnekliğe ve aldatmaya kayar. Kurallara bağlı kalırken olağan kuralların ötesindeki elverişli koşullardan da yararlanmak ve planları koşullara göre değiştirmek gerekir (s. 2). Ardından kitabın en bilinen ilkelerinden biri gelir: bütün savaşlar aldatmaya dayanır. Saldırabilecek durumdayken saldıramaz görünmek, güç kullanırken hareketsiz görünmek, yakındayken uzakta, uzaktayken yakında olduğuna düşmanı inandırmak gerekir. Düşmana yem atılır, düzensizlik taklidi yapılır ve sonra ezilir; düşman her noktada güvendeyse ona karşı hazırlıklı olunur, üstün güçteyse ondan kaçınılır (s. 2).",
+    "Son sayfada taktik öğütler rakibin psikolojisine yönelir: öfkeli bir rakip kışkırtılmalı, zayıf görünerek kibirlenmesi sağlanmalı; rahatındaysa ona soluk aldırılmamalı, güçleri birleşikse bölünmelidir. Düşmana hazırlıksız olduğu yerden saldırılmalı, beklenmediği yerde görünülmelidir. Bu zafer getiren hileler önceden açığa vurulmamalıdır (s. 3). Bölüm, başladığı yere dönerek kapanır: savaşı kazanan general savaştan önce “tapınağında” çok sayıda hesap yapar; kaybeden ise az hesap yapar. Çok hesap zafere, az hesap yenilgiye götürür; hiç hesap yapmamaksa en kötüsüdür (s. 3)."
+  ],
+  "key_points": [
+    {"point": "Savaş devlet için bir ölüm-kalım meselesidir", "explanation": "Savaş güvenliğe ya da yıkıma götürebileceği için hafife alınamaz; mutlaka dikkatle incelenmesi gereken bir konudur. Kitabın tüm temkinli tutumu bu tespitten doğar.", "pages": "1"},
+    {"point": "Zafer beş temel etkene bağlıdır", "explanation": "Ahlak yasası, gök, yer, komutan ve yöntem-disiplin; bir savaşın koşullarını belirleyen sabit ölçütlerdir. Bunları bilen kazanır, bilmeyen kaybeder.", "pages": "1"},
+    {"point": "Sonuç, yedi soruluk karşılaştırmayla önceden kestirilebilir", "explanation": "Beş etken iki taraf için tek tek karşılaştırıldığında (hükümdar, general, gök-yer, disiplin, güç, eğitim, ödül-ceza tutarlılığı) zaferin hangi tarafa yatkın olduğu görülebilir.", "pages": "2"},
+    {"point": "Plan, koşullara göre esnetilmelidir", "explanation": "Kurallar yol gösterir ama elverişli koşullar ortaya çıktığında onlardan yararlanmak ve planı değiştirmek gerekir.", "pages": "2"},
+    {"point": "Bütün savaşlar aldatmaya dayanır", "explanation": "Güçlüyken zayıf, yakındayken uzak görünmek; yem atmak ve düzensizlik taklidi yapmak düşmanın yanlış karar vermesini sağlar.", "pages": "2"},
+    {"point": "Rakibin zaaflarına göre hareket edilir", "explanation": "Öfkeli rakip kışkırtılır, kibirlenmeye yatkın olana zayıf görünülür, dinlenene rahat verilmez, birleşik güçler bölünür; saldırı hazırlıksız noktaya yapılır.", "pages": "2–3"},
+    {"point": "Zafer savaştan önceki hesapla kazanılır", "explanation": "Çok sayıda hesap yapan general kazanır; az hesap yapan kaybeder. Hesap yapmamak ise kesin yenilgidir.", "pages": "3"}
+  ],
+  "examples": [
+    {"title": "“Tapınakta” yapılan hesaplar", "description": "Yazar, savaşı kazanacak generalin savaş başlamadan önce tapınağında çok sayıda hesap yaptığını anlatır; kaybedecek olan ise az hesap yapar.", "purpose": "Zaferin sahadaki cesaretten önce plan masasında hazırlandığını somut bir imgeyle göstermek.", "pages": "3"},
+    {"title": "Generalin görevde tutulması ya da azli", "description": "Sun Tzu, öğüdünü dinleyip uygulayan generalin kazanacağını ve görevde kalması gerektiğini, dinlemeyenin ise yenileceğini ve azledilmesi gerektiğini söyler.", "purpose": "Yöntemin kişisel bir tercih değil, sonuç belirleyen bir ölçüt olduğunu vurgulamak.", "pages": "2"}
+  ],
+  "key_messages": [
+    "Savaş hafife alınamayacak kadar ciddi bir devlet meselesidir.",
+    "Savaşa girmeden önce kendi gücünü ve rakibini sistemli ölçütlerle karşılaştır.",
+    "Görünüş yönetimi ve aldatma, stratejinin merkezindedir.",
+    "Plan önemlidir, fakat koşullar değiştikçe esnetilmelidir.",
+    "Hazırlık ve hesap, zaferi savaş başlamadan belirler."
+  ],
+  "concepts": [
+    {"term": "Beş sabit etken", "original_term": "five constant factors", "definition": "Her savaş değerlendirmesinde hesaba katılması gereken beş temel unsur: ahlak yasası, gök, yer, komutan, yöntem ve disiplin.", "pages": "1"},
+    {"term": "Ahlak yasası", "original_term": "Moral Law", "definition": "Halkın hükümdarla tam bir uyum içinde olması ve tehlikeye rağmen onu izlemesi; bugünkü dille meşruiyet ve ortak amaç.", "pages": "1"},
+    {"term": "Gök", "original_term": "Heaven", "definition": "Gece-gündüz, soğuk-sıcak, mevsimler ve zamanlama gibi doğal ve zamansal koşullar.", "pages": "1"},
+    {"term": "Yer", "original_term": "Earth", "definition": "Uzaklıklar, tehlike ve güvenlik, açık arazi ve dar geçitler gibi coğrafi koşullar.", "pages": "1"},
+    {"term": "Yöntem ve disiplin", "original_term": "Method and discipline", "definition": "Ordunun örgütlenmesi, rütbe düzeni, ikmal yollarının bakımı ve harcamaların denetimi.", "pages": "1"},
+    {"term": "Aldatma", "original_term": "deception", "definition": "Gerçek niyet ve gücü gizleyerek düşmanı yanlış değerlendirmeye ve yanlış harekete yöneltme sanatı.", "pages": "2"}
+  ],
+  "people": [
+    {"name": "Sun Tzu", "role": "Öğütleri birinci ağızdan veren yazar; öğüdünü dinleyen generalin kazanacağını söyler.", "pages": "1–2"},
+    {"name": "Hükümdar (sovereign)", "role": "Ahlak yasasına sadakati karşılaştırılan ve halkın uyum içinde izlemesi gereken devlet başı.", "pages": "1–2"},
+    {"name": "General / komutan", "role": "Bilgelik, içtenlik, iyilikseverlik, cesaret ve katılık erdemlerini taşıması beklenen ordu lideri.", "pages": "1"}
+  ],
+  "events": [],
+  "simple_explanations": [
+    {"idea": "Beş etken ve yedi soruyla savaşı önceden kestirmek", "everyday_example": "Bir şirketin yeni bir pazara girmeden önce ekibinin uyumunu, piyasa koşullarını, rakiplerin konumunu, yöneticilerinin yetkinliğini ve süreçlerinin disiplinini rakipleriyle tek tek karşılaştırması gibidir. Tablo netleştikçe girişimin başarı şansı da görünür hâle gelir."},
+    {"idea": "Güçlüyken zayıf görünmek", "everyday_example": "Bir pazarlıkta asıl seçeneklerini ve bütçeni baştan açık etmemek, karşı tarafın gerçek gücünü yanlış hesaplamasına yol açar. Sun Tzu'nun aldatma ilkesi, rakibin kararlarını senin belirlediğin görüntüye göre vermesini sağlamaktır."}
+  ],
+  "easily_missed": [
+    {"detail": "Komutanın erdemleri arasında cesaretin yanında “iyilikseverlik” (benevolence) ve “içtenlik” de sayılır; Sun Tzu'nun ideal lideri yalnızca sert ve kurnaz değildir.", "pages": "1"},
+    {"detail": "“Yöntem ve disiplin” başlığı ikmal yollarının bakımını ve askerî harcamaların denetimini de kapsar; lojistik ve bütçe, stratejinin parçası sayılır.", "pages": "1"},
+    {"detail": "Yedi sorudan biri ödül ve cezanın tutarlılığıdır; adil ve öngörülebilir bir teşvik sistemi gücün bir bileşeni olarak görülür.", "pages": "2"},
+    {"detail": "Bölüm hesapla başlar, aldatmayla devam eder ve yine hesapla biter; aldatma, plansız bir kurnazlık değil, hesabın bir aracıdır.", "pages": "1–3"}
+  ],
+  "short_quotes": [
+    {"text": "All warfare is based on deception.", "translation": "Bütün savaşlar aldatmaya dayanır.", "pages": "2"}
+  ],
+  "connections_previous": "Kitabın açılış bölümüdür; ön sayfalarda yalnızca başlık, çevirmen notu ve içindekiler yer alır. Bu bölüm kitabın genel çerçevesini kurar: savaşın ciddiyeti, değerlendirme ölçütleri ve aldatma ilkesi.",
+  "connections_next": "Bölüm, savaştan önceki hesabın önemini vurgulayarak kapanır. Bir sonraki bölüm bu hesabın en somut kalemine, yani savaşın maddi maliyetine ve uzun savaşların devleti nasıl tükettiğine geçer.",
+  "analyst_comment": "Bölüm, kitabın en sistematik kısmıdır: beş etken ve yedi soru, bugün de bir risk analizi veya rekabet değerlendirmesi şablonu olarak okunabilir. Güçlü yanı, sonucu kadere ya da cesarete değil ölçülebilir koşullara bağlamasıdır. Öte yandan etkenlerin nasıl tartılacağı (örneğin hangisinin daha ağır bastığı) açıklanmaz; metin bir kontrol listesi sunar, ama bir ağırlıklandırma yöntemi sunmaz. Aldatma ilkesi ise ahlaki açıdan yoruma açıktır ve kitabın bağlamı olan savaş durumu dışında dikkatle uyarlanmalıdır.",
+  "coverage_note": ""
+}
